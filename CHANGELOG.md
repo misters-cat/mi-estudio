@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.4 — 27-11-2026 · Contraste entre preguntas
+
+- Encabezados alternados en azul y lila suaves, bordes visibles y mayor separación entre preguntas y asignaciones.
+- La perla oficial se diferencia con un encabezado ámbar; el estado preparado mantiene el verde por encima de todos los colores.
+- Referencias y preparación personal mejor delimitadas; colores adaptados al modo oscuro y a la impresión.
+- Se conservan los menús, el plegado y la ubicación original del botón Copiar. Sin cambios en los contenidos.
+
 ## 0.4.3 — 27-11-2026 · Restauración del botón de copiado
 
 - Se revierte únicamente el cambio de ubicación del botón Copiar de v0.4.2.

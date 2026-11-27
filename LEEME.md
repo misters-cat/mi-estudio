@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.3
+# Mi Estudio v0.4.4
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -15,3 +15,5 @@ La semana piloto tiene preguntas cotejadas con los RTF, enlaces oficiales y come
 Formato: pregunta, asignación o contexto, texto bíblico y referencias mediante resources, seguidos de la preparación personal. Campos songs y readings. No almacenar ni incrustar ilustraciones o música; enlazar a fuentes oficiales. Los recursos externos requieren Internet.
 
 El botón Copiar conserva su ubicación original debajo del comentario, junto a Editar.
+
+Cada pregunta tiene un encabezado alternado azul/lila según su posición original. La perla oficial usa ámbar. Al preparar un elemento, el verde prevalece. No se modifica la ubicación de los controles.
