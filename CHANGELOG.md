@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.2 — 27-11-2026 · Copiado individual siempre visible
+
+- Botón Copiar comentario junto a Marcar preparado en cada pregunta o asignación, incluso con la respuesta plegada.
+- Copia únicamente la preparación personal, incluida la edición en curso si corresponde, sin referencias ni preguntas.
+- Se conservan el progreso, los colores, el plegado y todos los contenidos de la biblioteca.
+
 ## 0.4.1 — 27-11-2026 · Referencias, canciones e imágenes oficiales
 
 - Ficha de asignación, preguntas y referencias antes de la preparación personal, con enlaces a fuentes oficiales.
