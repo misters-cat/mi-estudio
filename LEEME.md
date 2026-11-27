@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.11
+# Mi Estudio v0.4.12
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -31,3 +31,5 @@ Los MP3 oficiales se reproducen con audio.src directo, sin fetch ni Blob previo.
 Desde v0.4.10 ambos formatos oficiales usan la reproducción nativa directa. El método previo de fetch para video queda reemplazado. Se muestra el código de error de HTMLMediaElement y se mantiene la alternativa oficial o local. Actualizar usa appv y refresh en la URL para reducir caché antigua. No se modifica la biblioteca.
 
 Visor de imágenes: resources con kind image y URL directa oficial WOL verificada. Activar una vez para consulta personal en el dispositivo (Biblioteca o tarjeta de imagen). Las miniaturas se cargan desde su fuente; el diálogo se cierra sin navegación. No se almacenan archivos de imágenes en GitHub ni se interceptan en la caché de la app. En caso de bloqueo se mantiene el enlace oficial. No presentar esta función como permiso de redistribución.
+
+Lectura simplificada: Opciones de estudio agrupa controles secundarios. El selector Ir a sección o párrafo abre la sección y el elemento elegido. Los números de párrafo se distinguen de los comentarios originales; la publicación oficial conserva el texto íntegro. Referencias y miniaturas quedan en la asignación. Se mantienen todos los datos personales.

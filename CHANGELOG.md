@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.12 — 27-11-2026 · Lectura simplificada y navegación por párrafos
+
+- Cabecera reducida: datos, búsqueda, filtros, copia general, impresión y acciones globales en Opciones de estudio.
+- Selector directo de secciones y párrafos que abre el elemento elegido y lo lleva a la vista, incluso si estaba plegado.
+- Tarjetas menos voluminosas, números de párrafo visibles, preguntas con contraste, referencias compactas y miniaturas reducidas.
+- Se conservan botones de copiar debajo del comentario, editar, preparado, plegado, reproductores y visor. Sin modificar el contenido ni el estado editorial.
+
 ## 0.4.11 — 27-11-2026 · Miniaturas y visor personal de imágenes
 
 - Miniaturas en las referencias de cada asignación, con ampliación en un diálogo de la propia aplicación y cierre sin abandonar el estudio.

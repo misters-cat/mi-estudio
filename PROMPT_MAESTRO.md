@@ -344,3 +344,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 
 ## Anexo v0.4.11 · imágenes
 - Verificar cada ilustración en la publicación oficial, mediante su enlace directo de imagen WOL. Incluirla en resources con kind image y label descriptivo en la pregunta o asignación correspondiente. Para diagramas y tablas visuales, proceder igual. No inventar URLs. Se mostrarán miniaturas y un visor de consulta personal, sin alojar copias de las imágenes en el repositorio. La visualización se activa en cada dispositivo; si la fuente no permite la carga, conservar enlace oficial. Esta indicación sustituye la restricción previa de mostrar solamente enlaces en la vista personal.
+
+
+## Anexo v0.4.12 · presentación compacta
+- Priorizar el número del párrafo, la pregunta y el comentario personal; distinguir claramente el contenido preparado de los párrafos oficiales, consultables en su fuente. Mantener referencias, imágenes y canciones en su posición, con controles compactos. Evitar repetir encabezados y textos de interfaz. Conservar los identificadores de cada elemento.
