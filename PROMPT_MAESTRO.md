@@ -348,3 +348,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 
 ## Anexo v0.4.12 · presentación compacta
 - Priorizar el número del párrafo, la pregunta y el comentario personal; distinguir claramente el contenido preparado de los párrafos oficiales, consultables en su fuente. Mantener referencias, imágenes y canciones en su posición, con controles compactos. Evitar repetir encabezados y textos de interfaz. Conservar los identificadores de cada elemento.
+
+
+## Anexo v0.4.13 · referencias consultables
+- Cada recurso no visual debe tener summary: síntesis original, breve y fiel al párrafo, nota, versículo o lección realmente asignados, cotejada con la publicación oficial. Conservar el enlace y la identificación exacta de la referencia. No copiar extensamente publicaciones protegidas ni confundir la síntesis con un comentario personal. Si la fuente no se puede comprobar, no inventar el contenido; indicar pendiente. Aumentar revision y mantener IDs.

@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.12
+# Mi Estudio v0.4.13
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -33,3 +33,5 @@ Desde v0.4.10 ambos formatos oficiales usan la reproducción nativa directa. El 
 Visor de imágenes: resources con kind image y URL directa oficial WOL verificada. Activar una vez para consulta personal en el dispositivo (Biblioteca o tarjeta de imagen). Las miniaturas se cargan desde su fuente; el diálogo se cierra sin navegación. No se almacenan archivos de imágenes en GitHub ni se interceptan en la caché de la app. En caso de bloqueo se mantiene el enlace oficial. No presentar esta función como permiso de redistribución.
 
 Lectura simplificada: Opciones de estudio agrupa controles secundarios. El selector Ir a sección o párrafo abre la sección y el elemento elegido. Los números de párrafo se distinguen de los comentarios originales; la publicación oficial conserva el texto íntegro. Referencias y miniaturas quedan en la asignación. Se mantienen todos los datos personales.
+
+Las referencias de cada ítem admiten resources[].summary, síntesis contextual original de la fuente verificada. El desplegable presenta dicha síntesis, enlace original y Copiar referencia. No republicar párrafos íntegros de publicaciones protegidas. Si falta una síntesis se indica como pendiente. El comentario personal permanece independiente.

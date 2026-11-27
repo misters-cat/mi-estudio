@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.13 — 27-11-2026 · Referencias consultables dentro del estudio
+
+- Consultar referencias muestra una síntesis contextual de la fuente junto a su título y enlace oficial, dentro del mismo desplegable.
+- Botón Copiar referencia copia título, síntesis y enlace; el botón Copiar comentario permanece separado y conserva su ubicación.
+- Referencias de la semana piloto enriquecidas y cotejadas con las publicaciones originales; no se republican párrafos completos. Las síntesis no disponibles se indican como pendientes.
+- Se mantienen el diseño compacto, imágenes, canciones, notas y progreso.
+
 ## 0.4.12 — 27-11-2026 · Lectura simplificada y navegación por párrafos
 
 - Cabecera reducida: datos, búsqueda, filtros, copia general, impresión y acciones globales en Opciones de estudio.
