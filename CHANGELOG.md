@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.3 — 27-11-2026 · Nuevas reuniones y comprobación local de referencias
+
+- Vida y Ministerio del 7–13 de diciembre: programa oficial, discurso, perlas, lectura, tres demostraciones, capítulo 20 de Sansón y cierre; en revisión.
+- La Atalaya del 11–17 de enero: 15 grupos de preguntas para 17 párrafos, cuatro textos LEA, recursos visuales, notas, repaso y sección de conductor; en revisión.
+- Biblioteca muestra el número real de referencias literales guardadas en el dispositivo. El paquete inicial de 221 referencias permanece intacto. No se han añadido transcripciones literales de las dos nuevas reuniones al paquete.
+- Pendientes: comprobación de canciones y ensayo de asignaciones, investigación adicional y revisión final.
+
 ## 0.5.2 — 27-11-2026 · Activación privada de referencias originales
 
 - Paquete de 221 referencias originales cifrado con AES-256-GCM; solo se publica el contenido cifrado, sin clave ni transcripciones legibles.
