@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.13
+# Mi Estudio v0.4.14
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -35,3 +35,5 @@ Visor de imágenes: resources con kind image y URL directa oficial WOL verificad
 Lectura simplificada: Opciones de estudio agrupa controles secundarios. El selector Ir a sección o párrafo abre la sección y el elemento elegido. Los números de párrafo se distinguen de los comentarios originales; la publicación oficial conserva el texto íntegro. Referencias y miniaturas quedan en la asignación. Se mantienen todos los datos personales.
 
 Las referencias de cada ítem admiten resources[].summary, síntesis contextual original de la fuente verificada. El desplegable presenta dicha síntesis, enlace original y Copiar referencia. No republicar párrafos íntegros de publicaciones protegidas. Si falta una síntesis se indica como pendiente. El comentario personal permanece independiente.
+
+Las referencias originales se conservan privadamente en state.exactRefs. Importar desde Biblioteca > Importar referencias originales con formato mi-estudio-exact-refs-v1 y entries: [{week,meeting,section,item,label,text,source}]. La importación no sustituye referencias locales ya guardadas. Copiar referencia usa el texto literal almacenado; se incluye en el respaldo personal. No subir transcripciones de publicaciones a GitHub. Si falta texto exacto, indicarlo y ofrecer el enlace oficial.

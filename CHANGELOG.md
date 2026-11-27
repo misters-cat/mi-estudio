@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.14 — 27-11-2026 · Texto original de las referencias
+
+- Consultar referencias prioriza el texto literal privado, no la síntesis. Cuando no está disponible indica que falta incorporarlo.
+- Importación de transcripciones extraídas de publicaciones aportadas por el usuario mediante JSON privado, y opción Añadir/Editar texto original por referencia.
+- Copiar referencia copia el texto exacto guardado, su identificación y enlace. Las referencias se conservan en el respaldo personal y no se suben a GitHub.
+- Se mantienen diseño, comentarios, progreso, multimedia y biblioteca pública.
+
 ## 0.4.13 — 27-11-2026 · Referencias consultables dentro del estudio
 
 - Consultar referencias muestra una síntesis contextual de la fuente junto a su título y enlace oficial, dentro del mismo desplegable.

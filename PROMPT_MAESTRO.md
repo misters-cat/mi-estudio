@@ -352,3 +352,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 
 ## Anexo v0.4.13 · referencias consultables
 - Cada recurso no visual debe tener summary: síntesis original, breve y fiel al párrafo, nota, versículo o lección realmente asignados, cotejada con la publicación oficial. Conservar el enlace y la identificación exacta de la referencia. No copiar extensamente publicaciones protegidas ni confundir la síntesis con un comentario personal. Si la fuente no se puede comprobar, no inventar el contenido; indicar pendiente. Aumentar revision y mantener IDs.
+
+
+## Anexo v0.4.14 · texto literal privado
+- El usuario requiere texto exacto de las referencias, no síntesis. Extraerlo únicamente de publicaciones aportadas por el usuario, conservando redacción y orden. Generar un archivo privado mi-estudio-exact-refs-v1 con entradas vinculadas por week, meeting, section, item y label; incluir text y source. No incorporar transcripciones extensas a la biblioteca pública de GitHub. Cuando falte el texto, indicar pendiente y conservar el enlace oficial; no presentar una síntesis como texto original. Este anexo sustituye la presentación de síntesis de v0.4.13.
