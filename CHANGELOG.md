@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.5 — 27-11-2026 · La Atalaya hasta el 2 de mayo
+
+- Nueve artículos nuevos de marzo y abril, comentarios por grupo de preguntas, textos LEA, análisis de ilustraciones y recuadros, repaso y conductor.
+- Todas las Atalayas del período tienen preparación incorporada. Los estudios nuevos permanecen en revisión; quedan pendientes medios directos, imágenes individuales y referencias literales privadas.
+- Las reuniones y datos anteriores se conservan.
+
 ## 0.5.4 — 27-11-2026 · Atalayas de enero y febrero
 
 - Seis estudios nuevos: 18 y 25 de enero; 1, 8, 15 y 22 de febrero. Comentarios por grupo, textos LEA, análisis visual, repaso y conductor.

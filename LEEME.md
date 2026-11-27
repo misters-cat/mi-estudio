@@ -47,3 +47,5 @@ Activación privada de referencias: paquete AES-256-GCM private-refs-dic-ene.aes
 Biblioteca muestra referencias originales realmente guardadas en este dispositivo. Nuevos estudios en revisión: VMC 7–13 dic 2026 y Atalaya 11–17 ene 2027. El paquete privado anterior no se modifica.
 
 0.5.4: Seis Atalayas de enero y febrero en revisión; referencias privadas originales previas preservadas.
+
+0.5.5: La Atalaya hasta el 2 de mayo de 2027 tiene preparación incorporada, pendiente de cierre editorial y multimedia.
