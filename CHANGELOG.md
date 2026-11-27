@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.6 — 27-11-2026 · Primera preparación de Vida y Ministerio hasta abril
+
+- Incorporadas las 18 semanas pendientes de Vida y Ministerio y un apartado especial de la Conmemoración.
+- Todas las semanas del período cuentan con contenido en ambas reuniones o programa especial. Los nuevos estudios son borradores en revisión: faltan discursos desarrollados, demostraciones completas, preguntas exactas del EBC, cotejo de fuentes y multimedia.
+- Se preservan las preparaciones anteriores y el paquete privado de 221 referencias; no se añaden textos literales de las nuevas semanas al paquete.
+
 ## 0.5.5 — 27-11-2026 · La Atalaya hasta el 2 de mayo
 
 - Nueve artículos nuevos de marzo y abril, comentarios por grupo de preguntas, textos LEA, análisis de ilustraciones y recuadros, repaso y conductor.

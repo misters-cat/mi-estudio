@@ -49,3 +49,5 @@ Biblioteca muestra referencias originales realmente guardadas en este dispositiv
 0.5.4: Seis Atalayas de enero y febrero en revisión; referencias privadas originales previas preservadas.
 
 0.5.5: La Atalaya hasta el 2 de mayo de 2027 tiene preparación incorporada, pendiente de cierre editorial y multimedia.
+
+0.5.6: todas las reuniones regulares hasta el 2 de mayo de 2027 tienen preparación inicial. No confundir borrador editorial con estudio completo; verificar el material original y multimedia.
