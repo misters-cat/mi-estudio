@@ -4992,8 +4992,600 @@
         "at": {
           "title": "Cómo fortalecer nuestra amistad con Jehová y con Jesús",
           "source": "w_S_202611_03.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1",
+                  "title": "Párrafo 1 · Cómo sabemos que Jehová quiere que lo conozcamos",
+                  "body": "Nos creó con la capacidad de ser sus amigos y demuestra interés por quienes lo buscan. El hecho de que escuche nuestras oraciones y nos guíe individualmente muestra que no se trata de una relación distante.",
+                  "ref": "Salmo 139:1-4",
+                  "kind": "Comentario",
+                  "question": "¿Cómo sabemos que Jehová quiere que lo conozcamos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 1"
+                },
+                {
+                  "id": "p2",
+                  "title": "Párrafo 2 · Cómo es posible ser amigos de Dios a pesar de la imperfección",
+                  "body": "El pecado heredado nos alejó de Dios, pero él tomó la iniciativa de hacer posible la reconciliación mediante el rescate. Así sabemos que nuestra imperfección no impide que cultivemos una amistad sincera con él.",
+                  "ref": "Romanos 5:10; 1 Juan 4:9",
+                  "kind": "Comentario",
+                  "question": "¿Cómo es posible ser amigos de Dios a pesar de la imperfección?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · Qué distingue nuestra amistad con Jehová",
+                  "body": "Él es nuestro Creador y es infinitamente superior a nosotros. Que nos conceda la posibilidad de acercarnos a él es un privilegio que ninguna relación humana puede igualar.",
+                  "ref": "Salmo 15:1",
+                  "kind": "Comentario",
+                  "question": "¿Qué distingue nuestra amistad con Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Qué puede costarnos creer",
+                  "body": "Quizá aceptemos que Jehová ama a su pueblo y quiere que vivamos para siempre, pero nos cueste creer que desea nuestra amistad personal. Nuestros errores no deben impedirnos apreciar las pruebas de su cariño.",
+                  "ref": "Romanos 6:23",
+                  "kind": "Comentario",
+                  "question": "¿Qué puede costarnos creer?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Qué prueba el deseo de Jehová de ser nuestro amigo",
+                  "body": "El rescate es la prueba más convincente. Desde la rebelión en Edén, Jehová empezó a preparar la solución y estuvo dispuesto a entregar a su Hijo. Ese amor no depende de que nosotros seamos perfectos.",
+                  "ref": "Juan 3:16; Génesis 3:15",
+                  "kind": "Comentario",
+                  "question": "¿Qué prueba el deseo de Jehová de ser nuestro amigo?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5"
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Cómo nos ayuda Jehová a acercarnos a él",
+                  "body": "Nos atrae con cariño y nos invita a contarle nuestras preocupaciones. Cuando tomamos la iniciativa de orarle y acercarnos mediante su Palabra, responde con su ayuda. La amistad requiere participación de ambos.",
+                  "ref": "Santiago 4:8; Juan 6:44",
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos ayuda Jehová a acercarnos a él?",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 4:8",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6"
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Qué significa que Jehová muestre amor leal",
+                  "body": "Su cariño a sus amigos está unido a un compromiso profundo. No es una emoción pasajera que desaparece en cuanto cometemos un error. Eso me da confianza para seguir buscándolo con sinceridad.",
+                  "ref": "Éxodo 34:6",
+                  "kind": "Comentario",
+                  "question": "¿Qué significa que Jehová muestre amor leal?",
+                  "resources": [
+                    {
+                      "label": "LEA: Éxodo 34:6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/2/34",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7"
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · Cómo recordó a Abrahán y a David",
+                  "body": "Mucho después de la muerte de Abrahán, Jehová todavía lo consideraba su amigo. También mantuvo la promesa hecha a David al concederle a Jesús el derecho a su trono. El tiempo no hace que Jehová olvide su cariño.",
+                  "ref": "Isaías 41:8; Lucas 1:32, 33",
+                  "kind": "Comentario",
+                  "question": "¿Cómo recordó a Abrahán y a David?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · Qué aprendemos del caso de Ana",
+                  "body": "Ana sufrió por no poder tener hijos y por las burlas de Peniná. Jehová escuchó su oración. Aunque nuestros problemas sean distintos, su experiencia me anima a hablar con franqueza y a confiar en que Dios no nos pasa por alto.",
+                  "ref": "1 Samuel 1:4-20",
+                  "kind": "Comentario",
+                  "question": "¿Qué aprendemos del caso de Ana?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Por qué son superiores los consejos de Jehová",
+                  "body": "Conoce todas las circunstancias, entiende lo que nos beneficia y desea nuestro bien. Al meditar en su Palabra podemos desarrollar discernimiento que no depende de la experiencia limitada de un consejero humano.",
+                  "ref": "Salmo 119:98-100; Isaías 48:17, 18",
+                  "kind": "Comentario",
+                  "question": "¿Por qué son superiores los consejos de Jehová?",
+                  "resources": [
+                    {
+                      "label": "LEA: Salmo 119:98-100",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/19/119",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · Cómo demuestra Jehová su generosidad",
+                  "body": "Nos da la vida, alimento, sabiduría cuando la pedimos y perdón cuando nos arrepentimos. Sobre todo, nos trata con dignidad y nos permite acercarnos a él mediante el rescate.",
+                  "ref": "Salmo 145:16; Santiago 1:5",
+                  "kind": "Comentario",
+                  "question": "¿Cómo demuestra Jehová su generosidad?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Qué necesitamos para mantener su amistad",
+                  "body": "La fe nos permite confiar en que Jehová existe y recompensa a quienes lo buscan. Esa convicción nos mueve a demostrarle respeto, permanecer leales y tratar a sus amigos con amor leal.",
+                  "ref": "Hebreos 11:6",
+                  "kind": "Comentario",
+                  "question": "¿Qué necesitamos para mantener su amistad?",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Qué es temer a Dios",
+                  "body": "No es vivir aterrorizado, sino quererlo tanto que no deseemos desagradarle. Cuando tengo que decidir algo, ese respeto me anima a buscar primero su manera de pensar y a confiar en su orientación.",
+                  "ref": "Salmo 25:14; Proverbios 3:5, 6",
+                  "kind": "Comentario",
+                  "question": "¿Qué es temer a Dios?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Cómo mostramos lealtad a Jehová",
+                  "body": "Le damos prioridad en nuestras decisiones, hablamos a otros de sus cualidades y permanecemos firmes ante la oposición. No dejamos que una circunstancia difícil determine por sí sola la calidad de nuestra amistad con él.",
+                  "ref": "2 Samuel 22:26; Mateo 28:19, 20",
+                  "kind": "Comentario",
+                  "question": "¿Cómo mostramos lealtad a Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14"
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Cómo mostramos amor leal a otros",
+                  "body": "Recordamos los gestos de cariño que nos han hecho, protegemos nuestras amistades y buscamos maneras concretas de ayudar. No dejamos de apoyar a nuestros amigos cuando enfrentan dificultades.",
+                  "ref": "Miqueas 6:8",
+                  "kind": "Comentario",
+                  "question": "¿Cómo mostramos amor leal a otros?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15"
+                },
+                {
+                  "id": "p16_17",
+                  "title": "Párrafos 16 y 17 · a) ¿Cómo sabemos que Jesús quiere nuestra amistad? b) ¿En qué se diferencia de la amistad con Jehová",
+                  "body": "a) Jesús dio su vida por nosotros y nos invita a acercarnos a él. b) Jehová es a quien adoramos y dirigimos nuestras oraciones. Apreciamos profundamente a Jesús y seguimos su ejemplo sin confundir sus respectivas funciones.",
+                  "ref": "Juan 15:13, 15; Mateo 4:10; 6:9",
+                  "kind": "Comentario",
+                  "question": "a) ¿Cómo sabemos que Jesús quiere nuestra amistad? b) ¿En qué se diferencia de la amistad con Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 16 y 17"
+                },
+                {
+                  "id": "p18",
+                  "title": "Párrafo 18 · Cómo nos ayuda Jesús",
+                  "body": "Como consejero nos orienta; como futuro padre nos ofrece la posibilidad de disfrutar vida eterna; y como príncipe de paz nos ayuda a estar en paz con Jehová. Agradecemos esos beneficios al atender su enseñanza.",
+                  "ref": "Isaías 9:6",
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos ayuda Jesús?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 18"
+                },
+                {
+                  "id": "p19",
+                  "title": "Párrafo 19 · Cómo cultivamos amistad con Jesús",
+                  "body": "Estudiamos los Evangelios para conocer su personalidad y seguimos sus mandatos al tomar decisiones. También respaldamos a la congregación y su obra, lo que demuestra que nuestro cariño por él se traduce en acciones.",
+                  "ref": "Juan 15:14",
+                  "kind": "Comentario",
+                  "question": "¿Cómo cultivamos amistad con Jesús?",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 15:14",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/15",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 19"
+                },
+                {
+                  "id": "p20",
+                  "title": "Párrafo 20 · Cómo nos hace sentir este privilegio",
+                  "body": "Me llena de gratitud saber que Jehová y Jesús atienden nuestras necesidades espirituales. Quiero seguir dando pasos concretos para proteger esa amistad, especialmente cuando las preocupaciones dificulten dedicar tiempo a ella.",
+                  "ref": "Mateo 6:33",
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos hace sentir este privilegio?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 20"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r6",
+                  "title": "Santiago 4:8",
+                  "body": "El acercamiento no es unilateral: Dios promete responder a quien se acerca con sinceridad.",
+                  "ref": "Párrafo(s) 6",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 4:8",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r7",
+                  "title": "Éxodo 34:6",
+                  "body": "La descripción reúne misericordia, paciencia y fidelidad; no debemos aislar una cualidad de las demás.",
+                  "ref": "Párrafo(s) 7",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Éxodo 34:6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/2/34",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r10",
+                  "title": "Salmo 119:98-100",
+                  "body": "La reflexión y la obediencia producen entendimiento práctico, no solo acumulación de conocimientos.",
+                  "ref": "Párrafo(s) 10",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Salmo 119:98-100",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/19/119",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r12",
+                  "title": "Hebreos 11:6",
+                  "body": "Creer en la recompensa de Jehová nos mueve a buscarlo con empeño.",
+                  "ref": "Párrafo(s) 12",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r19",
+                  "title": "Juan 15:14",
+                  "body": "Obedecer a Jesús es una forma concreta de cultivar su amistad.",
+                  "ref": "Párrafo(s) 19",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 15:14",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/15",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Rescate",
+                  "body": "La escena del sacrificio de Jesús refuerza el precio que Jehová pagó para permitir nuestra amistad.",
+                  "ref": "Párrafo(s) 5 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Jehová recuerda a sus amigos",
+                  "body": "La ilustración reúne siervos del pasado y del presente y hace visible la esperanza de volver a vivir.",
+                  "ref": "Párrafo(s) 8 y 9 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Apoyar la congregación",
+                  "body": "La imagen relaciona la amistad con Jesús con la disposición a colaborar en la congregación.",
+                  "ref": "Párrafo(s) 19 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "La iniciativa de crear esa capacidad, ofrecer el rescate y atraernos con cariño revela su interés personal.",
+                  "ref": "Basada en los párrs. 1-6",
+                  "kind": "Comentario",
+                  "question": "¿Por qué quiere Jehová nuestra amistad?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Desarrollando fe, respeto, lealtad y amor leal hacia otros.",
+                  "ref": "Basada en los párrs. 12-15",
+                  "kind": "Comentario",
+                  "question": "¿Cómo cultivamos la amistad con Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Conociéndolo mediante los Evangelios, siguiendo sus mandatos y apoyando su obra.",
+                  "ref": "Basada en los párrs. 16-19",
+                  "kind": "Comentario",
+                  "question": "¿Cómo cultivamos la amistad con Jesús?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-5: razones para confiar en el amor de Jehová; 6-11: cómo actúa como amigo; 12-15: nuestra parte; 16-20: amistad con Jesús.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Destacar 4-5 para quienes dudan de su valor; dar espacio a 6, 12 y 19 para aplicaciones concretas. Pregunta auxiliar: ¿qué hábito demuestra que estamos poniendo de nuestra parte? Concluir con el privilegio de la amistad, sin confundir las funciones de Jehová y Jesús.",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo fortalecer nuestra amistad con Jehová y con Jesús",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
+          "subtitle": "Santiago 4:8",
+          "overview": "1-5: razones para confiar en el amor de Jehová; 6-11: cómo actúa como amigo; 12-15: nuestra parte; 16-20: amistad con Jesús. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 28,
+              "title": "Cómo hacernos amigos de Jehová",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_528_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_528_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 31,
+              "title": "Camina siempre con Jehová",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_531_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_531_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "«Ya no me sentiré provocado»",
@@ -5011,7 +5603,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026641",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026645",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }
@@ -5024,8 +5616,542 @@
         "at": {
           "title": "Cómo cultivar buenas amistades",
           "source": "w_S_202611_04.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1_2",
+                  "title": "Párrafos 1 y 2 · Qué les cuesta a muchas personas",
+                  "body": "Les cuesta formar amistades profundas y duraderas. Los amigos espirituales nos sostienen en buenos y malos momentos; pero para encontrar y conservarlos hay que superar obstáculos y trabajar en nuestra manera de tratar a los demás.",
+                  "ref": "Salmo 119:63; Hechos 20:35",
+                  "kind": "Comentario",
+                  "question": "¿Qué les cuesta a muchas personas?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 1 y 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · Qué actitud debemos evitar",
+                  "body": "La actitud de pensar primero en nosotros mismos. Cuando preguntamos sinceramente por el bienestar de otros y escuchamos su respuesta, demostramos que valoramos a la persona y no solo lo que puede hacer por nosotros.",
+                  "ref": "Filipenses 2:4",
+                  "kind": "Comentario",
+                  "question": "¿Qué actitud debemos evitar?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Por qué no aislarnos",
+                  "body": "Estar solos un rato puede ayudarnos a descansar, pero aislarnos de forma habitual dificulta conectar con otros. Juan valoraba conversar cara a cara. Las reuniones y momentos compartidos permiten que crezca una amistad real.",
+                  "ref": "2 Juan 12; Proverbios 18:1",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no aislarnos?",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Juan 12",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/63/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Por qué expresar sentimientos",
+                  "body": "Compartir nuestros pensamientos con una persona confiable permite que nos conozca y que pueda ayudarnos. No necesitamos contar todo a todos; podemos escoger el momento y el amigo apropiados.",
+                  "ref": "Proverbios 13:3; Eclesiastés 3:7",
+                  "kind": "Comentario",
+                  "question": "¿Por qué expresar sentimientos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5"
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Qué hacer si somos tímidos",
+                  "body": "Podemos pedirle ayuda a Jehová y dar pequeños pasos: saludar, hacer una pregunta sencilla o escuchar a alguien nuevo. Concentrarnos en mostrar cariño al otro reduce la preocupación por nuestra propia impresión.",
+                  "ref": "Filipenses 2:13; Juan 15:12",
+                  "kind": "Comentario",
+                  "question": "¿Qué hacer si somos tímidos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6"
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Cómo superar el agotamiento",
+                  "body": "A veces necesitamos descansar y eso es razonable. Sin embargo, reservar un momento realista para conversar o compartir una actividad agradable puede ayudarnos a cultivar relaciones que nos aporten ánimo.",
+                  "ref": "Eclesiastés 4:6",
+                  "kind": "Comentario",
+                  "question": "¿Cómo superar el agotamiento?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7"
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · a) ¿Por qué ampliar el círculo? b) ¿Qué enseña Pablo y Timoteo",
+                  "body": "a) Personas de distintas edades y antecedentes pueden enriquecer nuestra experiencia. b) Pablo valoraba a Timoteo por su interés sincero y su fidelidad, no porque fueran de la misma generación.",
+                  "ref": "Filipenses 2:19-22",
+                  "kind": "Comentario",
+                  "question": "a) ¿Por qué ampliar el círculo? b) ¿Qué enseña Pablo y Timoteo?",
+                  "resources": [
+                    {
+                      "label": "LEA: Filipenses 2:19-22",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/50/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · Qué exige hacer amigos",
+                  "body": "Hay que ser un buen amigo. Las cinco cualidades del artículo son lealtad, agradecimiento, cariño, perdón y generosidad. Podemos escoger una de ellas y buscar una forma concreta de demostrarla esta semana.",
+                  "ref": "Párrafo 9",
+                  "kind": "Comentario",
+                  "question": "¿Qué exige hacer amigos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Cómo se demuestra lealtad",
+                  "body": "Permanecemos junto a nuestros amigos cuando sufren, hablamos bien de ellos y cuidamos su reputación. El amor leal no desaparece al primer inconveniente; imita la constancia de Jehová.",
+                  "ref": "Éxodo 34:6; Proverbios 18:24",
+                  "kind": "Comentario",
+                  "question": "¿Cómo se demuestra lealtad?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · a) ¿Por qué agradecer? b) ¿Qué enseña Jesús",
+                  "body": "a) Agradecer evita que demos por sentado el cariño de un amigo. b) Jesús destacó que solo uno de los diez hombres curados volvió a darle las gracias. Podemos aprender a reconocer explícitamente los gestos que recibimos.",
+                  "ref": "Lucas 17:11-18",
+                  "kind": "Comentario",
+                  "question": "a) ¿Por qué agradecer? b) ¿Qué enseña Jesús?",
+                  "resources": [
+                    {
+                      "label": "LEA: Lucas 17:11-18",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/42/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Qué aprendemos de Jehová y Jesús",
+                  "body": "Ambos expresan afecto, no lo dan por supuesto. Jehová expresó el cariño que sentía por su Hijo; Jesús mostró amor por sus amigos durante sus dificultades. Podemos aprender a comunicar nuestros sentimientos con naturalidad.",
+                  "ref": "Juan 11:3, 5, 33-36; 13:1",
+                  "kind": "Comentario",
+                  "question": "¿Qué aprendemos de Jehová y Jesús?",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 11:3, 5, 33-36; 13:1",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Cómo expresar cariño",
+                  "body": "Decir que apreciamos a un amigo, elogiar una cualidad concreta y estar dispuestos a ayudarlo hace visible el cariño. Un consejo amable también puede demostrar amor cuando realmente busca su bienestar.",
+                  "ref": "Romanos 12:10; Proverbios 27:9",
+                  "kind": "Comentario",
+                  "question": "¿Cómo expresar cariño?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Por qué perdonar",
+                  "body": "Ningún amigo es perfecto. Si interpretamos cada error como una falta definitiva de cariño, debilitamos la relación. Buscar la paz y estar dispuestos a perdonar permite superar muchos malentendidos.",
+                  "ref": "Eclesiastés 7:21, 22",
+                  "kind": "Comentario",
+                  "question": "¿Por qué perdonar?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14"
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Por qué ser generosos",
+                  "body": "Compartir nuestro tiempo y atención demuestra que los amigos son importantes para nosotros. Ofrecer transporte, una comida o escuchar sin prisa puede fortalecer mucho una amistad sin que haga falta un gran gasto.",
+                  "ref": "Proverbios 11:25; Lucas 6:38",
+                  "kind": "Comentario",
+                  "question": "¿Por qué ser generosos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15"
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Qué valor tienen los buenos amigos",
+                  "body": "Nos alegran la vida, fortalecen nuestra relación con Jehová y nos ofrecen consuelo cuando llegan dificultades. También nos dan oportunidades de experimentar la alegría de ayudar.",
+                  "ref": "Proverbios 17:17; 2 Corintios 7:5-7",
+                  "kind": "Comentario",
+                  "question": "¿Qué valor tienen los buenos amigos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16"
+                },
+                {
+                  "id": "p17",
+                  "title": "Párrafo 17 · Por qué pueden durar para siempre",
+                  "body": "Compartir el amor a Jehová y aplicar su manera de tratar a los amigos da una base sólida a nuestras relaciones. No basta con haber hecho amigos; debemos seguir cuidando esas amistades.",
+                  "ref": "Proverbios 17:17",
+                  "kind": "Comentario",
+                  "question": "¿Por qué pueden durar para siempre?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 17"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r4",
+                  "title": "2 Juan 12",
+                  "body": "El contacto personal permite expresar sentimientos de maneras que un mensaje escrito no siempre transmite.",
+                  "ref": "Párrafo(s) 4",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Juan 12",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/63/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r8",
+                  "title": "Filipenses 2:19-22",
+                  "body": "Pablo resalta el interés genuino de Timoteo y su fidelidad probada, no su edad.",
+                  "ref": "Párrafo(s) 8",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Filipenses 2:19-22",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/50/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r11",
+                  "title": "Lucas 17:11-18",
+                  "body": "El hombre curado no dio por sentado el beneficio recibido: volvió para expresarlo.",
+                  "ref": "Párrafo(s) 11",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Lucas 17:11-18",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/42/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r12",
+                  "title": "Juan 11:3, 5, 33-36; 13:1",
+                  "body": "Jesús compartió el dolor de sus amigos aunque conocía la esperanza de resurrección.",
+                  "ref": "Párrafo(s) 12",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 11:3, 5, 33-36; 13:1",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Contacto personal",
+                  "body": "Las imágenes favorecen reservar tiempo para relacionarnos en persona.",
+                  "ref": "Párrafo(s) 4 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Cómo afrontar la timidez",
+                  "body": "El recuadro anima a comenzar por pasos sencillos y realistas.",
+                  "ref": "Párrafo(s) 6 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Agradecer la bondad",
+                  "body": "La comparación con el hombre curado invita a expresar gratitud de manera concreta.",
+                  "ref": "Párrafo(s) 11 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v3",
+                  "title": "Amistades duraderas",
+                  "body": "El recuadro presenta relaciones que se cultivaron mediante el servicio y el cariño mutuo.",
+                  "ref": "Párrafo(s) 17 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "Evitar centrarnos solo en nosotros, combatir el aislamiento, compartir sentimientos y ampliar nuestro círculo.",
+                  "ref": "Basada en los párrs. 3-8",
+                  "kind": "Comentario",
+                  "question": "¿Cómo superar obstáculos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Ser leales, agradecidos, afectuosos, perdonadores y generosos.",
+                  "ref": "Basada en los párrs. 9-15",
+                  "kind": "Comentario",
+                  "question": "¿Qué hábitos fortalecen las amistades?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Su amor es leal, expresivo y dispuesto a perdonar; debemos imitarlo.",
+                  "ref": "Basada en los párrs. 10-14",
+                  "kind": "Comentario",
+                  "question": "¿Qué aprendemos de Jehová y Jesús?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-2: necesidad de amigos; 3-8: obstáculos; 9-15: cinco hábitos; 16-17: valor de las amistades.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Evitar que el estudio haga sentir culpables a personas tímidas o agotadas. Dar tiempo a 4-8 y 10-15. Pregunta auxiliar: ¿qué gesto pequeño podemos hacer hoy para cuidar una amistad?",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Cómo cultivar buenas amistades",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
+          "subtitle": "Proverbios 17:17",
+          "overview": "1-2: necesidad de amigos; 3-8: obstáculos; 9-15: cinco hábitos; 16-17: valor de las amistades. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 107,
+              "title": "Dios nos enseñó a amar",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_607_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_607_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 154,
+              "title": "Un amor sin final",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_654_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_654_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "Somos responsables ante Jehová de nuestras acciones",
@@ -5043,7 +6169,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026641",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026646",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }
@@ -5056,8 +6182,558 @@
         "at": {
           "title": "Aprende a verte como Jehová te ve",
           "source": "w_S_202612_01.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1",
+                  "title": "Párrafo 1 · Por qué importa saber cómo nos ve Jehová",
+                  "body": "Si pensamos que Dios ama a los demás pero no a nosotros, podemos sufrir mucho y perder ánimo. Conocer cómo nos ve según la Biblia nos permite corregir esa impresión y acercarnos a él con confianza.",
+                  "ref": "Salmo 149:4",
+                  "kind": "Comentario",
+                  "question": "¿Por qué importa saber cómo nos ve Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 1"
+                },
+                {
+                  "id": "p2",
+                  "title": "Párrafo 2 · Qué muestran algunos ejemplos bíblicos",
+                  "body": "Siervos fieles como Mefibóset tuvieron sentimientos de poca valía. Su ejemplo demuestra que tener una impresión negativa de uno mismo no significa que Jehová comparta esa impresión.",
+                  "ref": "2 Samuel 9:8",
+                  "kind": "Comentario",
+                  "question": "¿Qué muestran algunos ejemplos bíblicos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · Qué efecto pueden tener otras personas",
+                  "body": "Los comentarios hirientes o el rechazo pueden llevarnos a interiorizar una opinión injusta de nosotros mismos. Conviene distinguir la valoración de otras personas de lo que realmente dice la Palabra de Dios.",
+                  "ref": "Párrafo 3",
+                  "kind": "Comentario",
+                  "question": "¿Qué efecto pueden tener otras personas?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Cómo influyen las circunstancias",
+                  "body": "Un entorno familiar poco cariñoso, experiencias dolorosas o limitaciones actuales pueden afectar la autoestima. Esas circunstancias no son una medida del amor de Jehová por una persona.",
+                  "ref": "Párrafo 4",
+                  "kind": "Comentario",
+                  "question": "¿Cómo influyen las circunstancias?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Cómo influye la imperfección",
+                  "body": "Nuestros errores pueden llevarnos a pensar que nunca alcanzaremos las normas de Jehová. Pero él conoce nuestras limitaciones y valora nuestro esfuerzo sincero por obedecerlo, en vez de esperar perfección ahora.",
+                  "ref": "1 Pedro 1:15, 16",
+                  "kind": "Comentario",
+                  "question": "¿Cómo influye la imperfección?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5"
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Por qué podemos sentir culpa sin haber obrado mal",
+                  "body": "A veces nos imponemos exigencias que van más allá de lo que realmente podemos hacer. El deseo de dar lo mejor a Jehová debe armonizar con nuestras circunstancias; sentir culpa no demuestra por sí solo que hayamos fallado.",
+                  "ref": "Párrafo 6",
+                  "kind": "Comentario",
+                  "question": "¿Por qué podemos sentir culpa sin haber obrado mal?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6"
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Qué ve Jehová en nosotros",
+                  "body": "Ve el valor que tiene cada ser humano creado con capacidades especiales y observa cualidades que quizá nosotros no reconocemos. Su manera de evaluar es superior a la nuestra.",
+                  "ref": "Isaías 55:9",
+                  "kind": "Comentario",
+                  "question": "¿Qué ve Jehová en nosotros?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7"
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · Qué valora de sus siervos dedicados",
+                  "body": "Valora su lealtad e integridad y los considera parte de su pueblo. La idea de pertenecerle no depende de una responsabilidad visible; refleja el cariño y la relación que hemos cultivado con él.",
+                  "ref": "Isaías 43:1, 4, 10, 13",
+                  "kind": "Comentario",
+                  "question": "¿Qué valora de sus siervos dedicados?",
+                  "resources": [
+                    {
+                      "label": "LEA: Isaías 43:1, 4, 10, 13",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/23/43",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · Qué hace con los pecados perdonados",
+                  "body": "Cuando nos arrepentimos sinceramente, Jehová ofrece perdón y no se concentra en nuestros errores anteriores. Recordar cómo trató a pecadores arrepentidos nos ayuda a no convertir el pasado en nuestra identidad permanente.",
+                  "ref": "Salmo 103:12-14; 1 Juan 1:7, 9",
+                  "kind": "Comentario",
+                  "question": "¿Qué hace con los pecados perdonados?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Depende nuestro valor de un nombramiento",
+                  "body": "No. Perder una responsabilidad, o no recibirla, no significa perder el cariño de Jehová. Podemos servirle con integridad en circunstancias muy diferentes, y eso es lo que realmente valora.",
+                  "ref": "Párrafo 10",
+                  "kind": "Comentario",
+                  "question": "¿Depende nuestro valor de un nombramiento?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · Cómo derrumbar pensamientos negativos",
+                  "body": "Podemos identificar esa idea como un razonamiento que debe someterse a la verdad bíblica. En vez de repetirla sin comprobarla, busquemos pruebas concretas del cariño de Jehová y meditemos en ellas.",
+                  "ref": "2 Corintios 10:4, 5",
+                  "kind": "Comentario",
+                  "question": "¿Cómo derrumbar pensamientos negativos?",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 10:4, 5",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/10",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Cómo usar la Biblia como espejo",
+                  "body": "Podemos pedir ayuda en oración y fijarnos en cómo trató Jehová a los personajes bíblicos. Después aplicamos lo aprendido a nuestro propio criterio y conducta, no nos limitamos a leer.",
+                  "ref": "Santiago 1:22-25",
+                  "kind": "Comentario",
+                  "question": "¿Cómo usar la Biblia como espejo?",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:22-25",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Qué ayuda a recordar nuestro valor",
+                  "body": "Reunir versículos, experiencias y recordatorios personales sobre el cariño de Jehová. Tenerlos disponibles facilita volver a ellos cuando surjan dudas y compartir con otros ideas que nos han fortalecido.",
+                  "ref": "Párrafo 13",
+                  "kind": "Comentario",
+                  "question": "¿Qué ayuda a recordar nuestro valor?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Cómo protegernos de malas influencias",
+                  "body": "Cuando sea posible, reducir el contacto con influencias que alimentan pensamientos negativos. Si no podemos evitarlas, recordar que su opinión no representa la de Jehová y buscar el apoyo de personas confiables.",
+                  "ref": "Párrafo 14",
+                  "kind": "Comentario",
+                  "question": "¿Cómo protegernos de malas influencias?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14"
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Qué hacer cuando las circunstancias limitan el servicio",
+                  "body": "Concentrarnos en lo que sí podemos hacer. Jehová no nos compara con quienes tienen otras energías o responsabilidades. Una oración, un mensaje de ánimo o una actividad espiritual adaptada a nuestra situación tienen valor.",
+                  "ref": "Párrafo 15",
+                  "kind": "Comentario",
+                  "question": "¿Qué hacer cuando las circunstancias limitan el servicio?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15"
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Qué hacer si vuelve un pensamiento negativo",
+                  "body": "No desanimarnos por el hecho de que vuelva. Renovar la manera de pensar requiere tiempo y práctica. Podemos recordar un texto, orar y seguir buscando ayuda espiritual y, si hace falta, apoyo profesional.",
+                  "ref": "Romanos 12:2",
+                  "kind": "Comentario",
+                  "question": "¿Qué hacer si vuelve un pensamiento negativo?",
+                  "resources": [
+                    {
+                      "label": "LEA: Romanos 12:2",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/45/12",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16"
+                },
+                {
+                  "id": "p17",
+                  "title": "Párrafo 17 · Cómo sabemos que somos valiosos para Jehová",
+                  "body": "La Biblia ofrece pruebas de su cariño, su perdón y su interés personal. Su criterio es más confiable que nuestras emociones cambiantes. Quiero seguir aprendiendo a verme de acuerdo con esas pruebas.",
+                  "ref": "1 Timoteo 6:12",
+                  "kind": "Comentario",
+                  "question": "¿Cómo sabemos que somos valiosos para Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 17"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r8",
+                  "title": "Isaías 43:1, 4, 10, 13",
+                  "body": "Las expresiones de pertenencia y valor muestran interés personal y un propósito para su pueblo.",
+                  "ref": "Párrafo(s) 8",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Isaías 43:1, 4, 10, 13",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/23/43",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r11",
+                  "title": "2 Corintios 10:4, 5",
+                  "body": "No todos los pensamientos arraigados son verdaderos; podemos contrastarlos con las Escrituras.",
+                  "ref": "Párrafo(s) 11",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 10:4, 5",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/10",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r12",
+                  "title": "Santiago 1:22-25",
+                  "body": "El espejo sirve cuando actuamos sobre lo que vemos, no cuando olvidamos la imagen al alejarnos.",
+                  "ref": "Párrafo(s) 12",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:22-25",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r16",
+                  "title": "Romanos 12:2",
+                  "body": "La renovación de la mente es continua; el progreso no siempre es instantáneo.",
+                  "ref": "Párrafo(s) 16",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Romanos 12:2",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/45/12",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Tres influencias",
+                  "body": "Las ilustraciones distinguen las opiniones ajenas, las circunstancias y la imperfección como factores que pueden distorsionar el criterio.",
+                  "ref": "Párrafo(s) 3 y 4 y 5 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Protegerse de influencias negativas",
+                  "body": "El material visual invita a identificar las influencias que deterioran nuestra autoestima.",
+                  "ref": "Párrafo(s) 14 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Centrarse en lo posible",
+                  "body": "La imagen recalca que las circunstancias actuales no anulan nuestro valor.",
+                  "ref": "Párrafo(s) 15 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v3",
+                  "title": "Renovar el pensamiento",
+                  "body": "La ilustración refuerza la necesidad de perseverar en un cambio gradual.",
+                  "ref": "Párrafo(s) 16 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "Por experiencias, comentarios ajenos, imperfección y exigencias injustas hacia nosotros mismos.",
+                  "ref": "Basada en los párrs. 1-6",
+                  "kind": "Comentario",
+                  "question": "¿Por qué cuesta creer que somos valiosos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Valora a sus siervos, su integridad y arrepentimiento, independientemente de nombramientos.",
+                  "ref": "Basada en los párrs. 7-10",
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos ve Jehová?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Contrastar pensamientos con la Biblia, reunir pruebas del amor de Dios, reducir influencias negativas y centrarnos en lo posible.",
+                  "ref": "Basada en los párrs. 11-17",
+                  "kind": "Comentario",
+                  "question": "¿Cómo aprender a vernos así?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-6: origen de pensamientos negativos; 7-10: cómo ve Jehová a sus siervos; 11-17: estrategias para transformar el criterio.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Tratar los sentimientos de culpa con empatía. Dar atención especial a 6, 9-10 y 15-16. Evitar sugerir que la depresión o el sufrimiento emocional se resuelven únicamente mediante más actividad espiritual. Destacar pruebas concretas del cariño divino.",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Aprende a verte como Jehová te ve",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
+          "subtitle": "Isaías 43:4",
+          "overview": "1-6: origen de pensamientos negativos; 7-10: cómo ve Jehová a sus siervos; 11-17: estrategias para transformar el criterio. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 136,
+              "title": "Que Jehová te bendiga",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_636_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_636_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 102,
+              "title": "Ayudemos a los débiles",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_602_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_602_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "«Actué por causa de mi nombre»",
@@ -5075,7 +6751,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://www.jw.org/es/biblioteca/revistas/atalaya-estudio-diciembre-2026/",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026682",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }
@@ -5088,8 +6764,550 @@
         "at": {
           "title": "Mantén «la vista fija en las cosas que no se ven»",
           "source": "w_S_202612_02.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1_2",
+                  "title": "Párrafos 1 y 2 · Por qué mirar lo que aún no se ve",
+                  "body": "Los primeros cristianos afrontaban persecución y dificultades. Pablo les recordó que la esperanza era duradera, a diferencia de sus problemas presentes. Ese enfoque les ayudaba a perseverar y elegir de acuerdo con su fe.",
+                  "ref": "2 Corintios 4:8, 9, 18",
+                  "kind": "Comentario",
+                  "question": "¿Por qué mirar lo que aún no se ve?",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 4:18",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 1 y 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · Por qué concentrarnos en el nuevo mundo",
+                  "body": "Las preocupaciones diarias pueden ocupar toda nuestra atención. Recordar la promesa del nuevo mundo nos ayuda a ver los problemas con perspectiva sin negar que son dolorosos.",
+                  "ref": "Salmo 37:10, 11",
+                  "kind": "Comentario",
+                  "question": "¿Por qué concentrarnos en el nuevo mundo?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Cómo ilustra una futura madre el efecto de la fe",
+                  "body": "Una mujer que espera un hijo toma decisiones desde ahora para cuidar su salud y la del bebé. Del mismo modo, una esperanza real influye en lo que elegimos hoy y no se queda en una simple ilusión.",
+                  "ref": "Judas 21",
+                  "kind": "Comentario",
+                  "question": "¿Cómo ilustra una futura madre el efecto de la fe?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5_6",
+                  "title": "Párrafos 5 y 6 · a) ¿Qué prometió Jehová? b) ¿Cómo actuaron Abrahán y Sara",
+                  "body": "a) Prometió que de Abrahán surgiría una gran nación. b) Ambos dejaron la estabilidad de Ur y vivieron en tiendas porque confiaban en la promesa, aunque todavía no tenían el hijo anunciado.",
+                  "ref": "Génesis 17:1, 2, 6; Hebreos 11:8-11",
+                  "kind": "Comentario",
+                  "question": "a) ¿Qué prometió Jehová? b) ¿Cómo actuaron Abrahán y Sara?",
+                  "resources": [
+                    {
+                      "label": "LEA: Génesis 17:1, 2, 6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/1/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 5 y 6"
+                },
+                {
+                  "id": "p7_8",
+                  "title": "Párrafos 7 y 8 · Por qué obedeció Abrahán",
+                  "body": "Confiaba en que Jehová cumpliría su promesa mediante Isaac y tenía poder incluso para devolverle la vida. Su disposición a obedecer reveló la profundidad de su fe; Dios impidió que sacrificara a su hijo.",
+                  "ref": "Hebreos 11:17-19; Génesis 22:11, 12",
+                  "kind": "Comentario",
+                  "question": "¿Por qué obedeció Abrahán?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 7 y 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · a) ¿Cómo vivían los israelitas? b) ¿Y Moisés",
+                  "body": "a) Los israelitas sufrían esclavitud. b) Moisés había sido adoptado por la hija del faraón y educado en un entorno privilegiado. El contraste ayuda a comprender la importancia de la elección que hizo después.",
+                  "ref": "Hechos 7:20-22",
+                  "kind": "Comentario",
+                  "question": "a) ¿Cómo vivían los israelitas? b) ¿Y Moisés?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Qué eligió Moisés a los 40 años",
+                  "body": "Eligió compartir la situación del pueblo de Dios en lugar de conservar los privilegios de Egipto. Su fe hizo que valorara más participar en el propósito divino que las ventajas inmediatas.",
+                  "ref": "Hebreos 11:24-26",
+                  "kind": "Comentario",
+                  "question": "¿Qué eligió Moisés a los 40 años?",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:24-26",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · Cómo mostraron fe otros siervos fieles",
+                  "body": "Tomaron decisiones que apoyaban el propósito de Jehová aunque no verían todas sus promesas cumplidas durante su vida. Su ejemplo demuestra que la fe puede orientar nuestras acciones aun cuando el resultado esté lejos.",
+                  "ref": "Hebreos 11:39, 40",
+                  "kind": "Comentario",
+                  "question": "¿Cómo mostraron fe otros siervos fieles?",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:39, 40",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Cómo ayuda la esperanza a aguantar",
+                  "body": "Una enfermedad grave u otra pérdida puede causar mucho dolor. Tener presente que Jehová promete un futuro sin sufrimiento puede ayudarnos a recuperar poco a poco la perspectiva y mantener la confianza.",
+                  "ref": "2 Pedro 3:13",
+                  "kind": "Comentario",
+                  "question": "¿Cómo ayuda la esperanza a aguantar?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · a) ¿Por qué imaginar el Paraíso? b) ¿Qué más necesitamos",
+                  "body": "a) Nos ayuda a pensar en sus beneficios de manera concreta. b) La imaginación debe ir acompañada de pruebas bíblicas, estudio y reflexión; así nuestra confianza tiene fundamento y no depende solo de imágenes agradables.",
+                  "ref": "Párrafo 13",
+                  "kind": "Comentario",
+                  "question": "a) ¿Por qué imaginar el Paraíso? b) ¿Qué más necesitamos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Qué entretenimiento escogeremos",
+                  "body": "Si esperamos un mundo libre de violencia, inmoralidad y espiritismo, es coherente que examinemos ahora lo que vemos y escuchamos. No queremos acostumbrarnos a disfrutar conductas que desagradan a Jehová.",
+                  "ref": "Salmo 11:5; Apocalipsis 21:8",
+                  "kind": "Comentario",
+                  "question": "¿Qué entretenimiento escogeremos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14"
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Cómo aprovechan algunos el tiempo libre",
+                  "body": "Algunas familias han incluido actividades que fortalecen su espiritualidad, como conocer congregaciones o instalaciones de la organización durante viajes. Cada familia puede elegir actividades que contribuyan a acercarse a Jehová.",
+                  "ref": "Párrafo 15",
+                  "kind": "Comentario",
+                  "question": "¿Cómo aprovechan algunos el tiempo libre?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15"
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Cómo influye la fe en decisiones materiales",
+                  "body": "Reconocemos que necesitamos cubrir necesidades reales, pero evitamos convertir las posesiones en la prioridad principal. La esperanza eterna nos ayuda a evaluar si un deseo material merece todo el tiempo que exige.",
+                  "ref": "1 Corintios 7:29-31",
+                  "kind": "Comentario",
+                  "question": "¿Cómo influye la fe en decisiones materiales?",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Corintios 7:29-31",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/46/7",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16"
+                },
+                {
+                  "id": "p17",
+                  "title": "Párrafo 17 · Cómo influye en decisiones de futuro",
+                  "body": "En asuntos como trabajo, matrimonio o familia cada cristiano debe decidir personalmente. Podemos preguntarnos cómo refleja nuestra elección la confianza en las promesas de Jehová y qué oportunidades de servicio permite.",
+                  "ref": "1 Corintios 7:28, 37, 38",
+                  "kind": "Comentario",
+                  "question": "¿Cómo influye en decisiones de futuro?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 17"
+                },
+                {
+                  "id": "p18",
+                  "title": "Párrafo 18 · Qué beneficios recibimos ahora",
+                  "body": "La fe fortalece nuestra capacidad de aguantar dificultades y nos ayuda a tomar decisiones sabias sobre tiempo y prioridades. La esperanza no solo beneficia a nuestro futuro; también orienta la vida presente.",
+                  "ref": "2 Corintios 4:18",
+                  "kind": "Comentario",
+                  "question": "¿Qué beneficios recibimos ahora?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 18"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r1_2",
+                  "title": "2 Corintios 4:18",
+                  "body": "Pablo contrasta lo temporal con lo eterno; no pide ignorar las dificultades sino mirarlas con perspectiva.",
+                  "ref": "Párrafo(s) 1 y 2",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 4:18",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r5_6",
+                  "title": "Génesis 17:1, 2, 6",
+                  "body": "La promesa parecía difícil desde el punto de vista humano, pero su fundamento era el poder de Jehová.",
+                  "ref": "Párrafo(s) 5 y 6",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Génesis 17:1, 2, 6",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/1/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r10",
+                  "title": "Hebreos 11:24-26",
+                  "body": "La fe de Moisés se vio en una elección costosa, no solo en sus convicciones internas.",
+                  "ref": "Párrafo(s) 10",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:24-26",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r11",
+                  "title": "Hebreos 11:39, 40",
+                  "body": "La aprobación divina es compatible con esperar un cumplimiento futuro.",
+                  "ref": "Párrafo(s) 11",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Hebreos 11:39, 40",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/58/11",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r16",
+                  "title": "1 Corintios 7:29-31",
+                  "body": "El carácter temporal del sistema ayuda a evaluar prioridades sin descuidar deberes presentes.",
+                  "ref": "Párrafo(s) 16",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Corintios 7:29-31",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/46/7",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Abrahán y Sara",
+                  "body": "La imagen destaca el contraste entre seguridad material y confianza en una promesa futura.",
+                  "ref": "Párrafo(s) 5 y 6 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Moisés",
+                  "body": "La ilustración ayuda a comparar sus privilegios con su decisión de apoyar al pueblo de Dios.",
+                  "ref": "Párrafo(s) 10 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Tiempo libre",
+                  "body": "La imagen se relaciona con actividades que pueden fortalecer la fe.",
+                  "ref": "Párrafo(s) 15 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v3",
+                  "title": "Decisiones de futuro",
+                  "body": "El material visual invita a pensar en cómo las decisiones reflejan esperanza, sin convertir elecciones personales en reglas.",
+                  "ref": "Párrafo(s) 16 y 17 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "Eligieron obedecer y apoyar el propósito de Jehová antes de ver las promesas cumplidas.",
+                  "ref": "Basada en los párrs. 5-11",
+                  "kind": "Comentario",
+                  "question": "¿Cómo demostraron fe los siervos del pasado?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Da perspectiva y confianza en un futuro que Jehová promete.",
+                  "ref": "Basada en los párrs. 12-13",
+                  "kind": "Comentario",
+                  "question": "¿Cómo ayuda la fe a aguantar?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Evaluaremos entretenimiento, tiempo, posesiones y planes de futuro según nuestras prioridades espirituales.",
+                  "ref": "Basada en los párrs. 14-17",
+                  "kind": "Comentario",
+                  "question": "¿Qué decisiones tomaremos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-4: esperanza y decisiones; 5-11: ejemplos de fe; 12-13: afrontar pruebas; 14-18: decisiones actuales.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Enfatizar que tener esperanza no invalida el dolor. Relacionar 4 con las decisiones cotidianas; reservar tiempo para 13 y 16-17. Respetar las decisiones personales y no establecer normas adicionales.",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Mantén «la vista fija en las cosas que no se ven»",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
+          "subtitle": "2 Corintios 4:18",
+          "overview": "1-4: esperanza y decisiones; 5-11: ejemplos de fe; 12-13: afrontar pruebas; 14-18: decisiones actuales. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 144,
+              "title": "No dejes de mirar allí",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_644_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_644_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 156,
+              "title": "Si tienes fe",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_656_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_656_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "Mantente moralmente limpio en un mundo moralmente sucio",
@@ -5107,7 +7325,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://www.jw.org/es/biblioteca/revistas/atalaya-estudio-diciembre-2026/",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026683",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }
@@ -5120,8 +7338,504 @@
         "at": {
           "title": "Igual que Jesús, apoyemos únicamente el Reino de Dios",
           "source": "w_S_202612_03.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1_2",
+                  "title": "Párrafos 1 y 2 · Por qué no tomó Jesús partido político",
+                  "body": "Vivió bajo un gobierno que causaba sufrimiento, pero sabía que el Reino de Dios ofrecía la solución duradera. En vez de buscar poder político, dedicó su actividad a enseñar y anunciar ese Reino.",
+                  "ref": "1 Pedro 2:21; Mateo 4:23",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no tomó Jesús partido político?",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Pedro 2:21",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/60/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 1 y 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · a) ¿Qué es ser neutral? b) ¿Qué analizamos",
+                  "body": "a) Significa no adoptar un bando en las disputas políticas. b) Examinamos cómo Jesús rechazó el poder político, enseñó a no recurrir a la violencia y evitó tomar partido en controversias.",
+                  "ref": "Mateo 6:10",
+                  "kind": "Comentario",
+                  "question": "a) ¿Qué es ser neutral? b) ¿Qué analizamos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Cuál era el ambiente político en Israel",
+                  "body": "Muchos judíos deseaban liberarse de la dominación romana. Habían surgido rebeliones y figuras que prometían liberación. Ese ambiente explica por qué la presión para que Jesús actuara como dirigente era intensa.",
+                  "ref": "Hechos 5:37",
+                  "kind": "Comentario",
+                  "question": "¿Cuál era el ambiente político en Israel?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Qué esperaban algunos discípulos",
+                  "body": "Algunos esperaban que Jesús liberara a Israel de Roma. Los discípulos que iban a Emaús manifestaron esa expectativa. Su ejemplo enseña que era necesario ajustar las ideas personales al propósito de Jehová.",
+                  "ref": "Lucas 24:21",
+                  "kind": "Comentario",
+                  "question": "¿Qué esperaban algunos discípulos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5"
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Cómo reaccionó ante el intento de hacerlo rey",
+                  "body": "Se retiró para evitar que lo proclamaran rey. Aunque acababa de demostrar un poder extraordinario y podía ganar gran apoyo popular, no permitió que esa oportunidad desviara su misión.",
+                  "ref": "Juan 6:15",
+                  "kind": "Comentario",
+                  "question": "¿Cómo reaccionó ante el intento de hacerlo rey?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6"
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Por qué no aceptó el poder político",
+                  "body": "Sabía que ningún gobierno humano podía eliminar de forma definitiva todos los problemas. La autoridad del Reino provendría de Jehová, no de una elección popular o de una rebelión.",
+                  "ref": "Salmo 146:3",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no aceptó el poder político?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7"
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · Qué explicó a Pilato",
+                  "body": "Le dejó claro que su Reino no formaba parte del mundo ni dependía de sus gobiernos. Eso explica por qué sus seguidores no lucharon para impedir su arresto.",
+                  "ref": "Juan 18:33-36",
+                  "kind": "Comentario",
+                  "question": "¿Qué explicó a Pilato?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · Cómo imitamos a Jesús",
+                  "body": "Respetamos las leyes y pagamos los impuestos, pero mantenemos nuestra esperanza en el Reino. Ser neutral no significa tratar con desprecio a las autoridades ni a quienes tienen otras convicciones.",
+                  "ref": "Romanos 13:1, 7; Tito 3:1",
+                  "kind": "Comentario",
+                  "question": "¿Cómo imitamos a Jesús?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Por qué conspiraron contra Jesús",
+                  "body": "Los dirigentes religiosos temían perder su posición y consideraban que Jesús era una amenaza. Su ejemplo muestra que él mantuvo una actitud pacífica incluso ante una oposición muy injusta.",
+                  "ref": "Juan 11:47-53",
+                  "kind": "Comentario",
+                  "question": "¿Por qué conspiraron contra Jesús?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · Por qué pidió que consiguieran espadas",
+                  "body": "El relato muestra que dos espadas no eran una preparación para combatir a una multitud. Jesús aprovechó la situación para dejar una enseñanza clara sobre no responder violentamente a la persecución.",
+                  "ref": "Lucas 22:36-38",
+                  "kind": "Comentario",
+                  "question": "¿Por qué pidió que consiguieran espadas?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Qué le enseñó a Pedro",
+                  "body": "Le ordenó guardar la espada y no responder con violencia. Incluso atendió al hombre herido. Su conducta mostró que los discípulos no debían defender su fe atacando a otros.",
+                  "ref": "Mateo 26:51-53; Lucas 22:50, 51",
+                  "kind": "Comentario",
+                  "question": "¿Qué le enseñó a Pedro?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Por qué rechazar los conflictos violentos",
+                  "body": "Jesús enseñó que el amor y la unidad identificarían a sus discípulos. Participar en conflictos que enfrentan a personas de diferentes países sería incompatible con esa manera de entender el discipulado.",
+                  "ref": "Juan 13:35; 17:11, 20-23",
+                  "kind": "Comentario",
+                  "question": "¿Por qué rechazar los conflictos violentos?",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 13:35; 17:11, 20-23",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14_15",
+                  "title": "Párrafos 14 y 15 · a) ¿Por qué eran controvertidos los impuestos? b) ¿Qué trampa tendieron",
+                  "body": "a) Muchos veían el tributo como señal de sometimiento a Roma. b) Querían que Jesús eligiera una respuesta que enfrentara a los judíos o a Roma. Él distinguió las obligaciones hacia César de las obligaciones hacia Dios.",
+                  "ref": "Mateo 22:19-21",
+                  "kind": "Comentario",
+                  "question": "a) ¿Por qué eran controvertidos los impuestos? b) ¿Qué trampa tendieron?",
+                  "resources": [
+                    {
+                      "label": "LEA: Mateo 22:19-21",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/40/22",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 14 y 15"
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Cómo imitamos a Jesús ante injusticias",
+                  "body": "Podemos sentir preocupación y compasión sin adoptar un bando político. Controlamos nuestras palabras y reacciones, evitamos comentarios que fomenten división y buscamos formas pacíficas de ayudar a otros.",
+                  "ref": "Mateo 9:36",
+                  "kind": "Comentario",
+                  "question": "¿Cómo imitamos a Jesús ante injusticias?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16"
+                },
+                {
+                  "id": "p17",
+                  "title": "Párrafo 17 · Por qué apoyar el Reino",
+                  "body": "Nuestra fe nos lleva a reconocer los límites de los gobiernos humanos y a anunciar la esperanza que encontramos en las Escrituras. Esa confianza debe reflejarse tanto en nuestras palabras como en nuestra conducta.",
+                  "ref": "Jeremías 10:23",
+                  "kind": "Comentario",
+                  "question": "¿Por qué apoyar el Reino?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 17"
+                },
+                {
+                  "id": "p18",
+                  "title": "Párrafo 18 · Qué situaciones pueden poner a prueba la neutralidad",
+                  "body": "Pueden surgir presiones de autoridades, organizaciones o conflictos. El siguiente artículo ofrece consejos para fortalecer nuestras convicciones y prepararnos con anticipación de forma respetuosa y pacífica.",
+                  "ref": "Párrafo 18",
+                  "kind": "Comentario",
+                  "question": "¿Qué situaciones pueden poner a prueba la neutralidad?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 18"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r1_2",
+                  "title": "1 Pedro 2:21",
+                  "body": "El modelo de Jesús abarca su conducta bajo sufrimiento; seguirlo requiere examinar cómo respondía.",
+                  "ref": "Párrafo(s) 1 y 2",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Pedro 2:21",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/60/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r13",
+                  "title": "Juan 13:35; 17:11, 20-23",
+                  "body": "El amor y la unidad dan una base positiva a la neutralidad, más allá de abstenerse de ciertos actos.",
+                  "ref": "Párrafo(s) 13",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 13:35; 17:11, 20-23",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r14_15",
+                  "title": "Mateo 22:19-21",
+                  "body": "Jesús respondió con respeto a una pregunta diseñada para provocar un enfrentamiento.",
+                  "ref": "Párrafo(s) 14 y 15",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Mateo 22:19-21",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/40/22",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Jesús rechaza ser rey",
+                  "body": "La imagen destaca que no aprovechó el apoyo popular para obtener poder.",
+                  "ref": "Párrafo(s) 6 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Pedro y la espada",
+                  "body": "La escena recuerda el rechazo de Jesús a la violencia como defensa de sus seguidores.",
+                  "ref": "Párrafo(s) 12 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Neutralidad de corazón",
+                  "body": "La imagen y el recuadro invitan a cuidar las opiniones y conversaciones, no solo las acciones públicas.",
+                  "ref": "Párrafo(s) 16 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "El Reino de Dios es la esperanza central y Jesús no buscó poder político.",
+                  "ref": "Basada en los párrs. 4-9",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no tomar partido?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Jesús ordenó rechazarla y sus discípulos se distinguen por el amor y la unidad.",
+                  "ref": "Basada en los párrs. 10-13",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no participar en violencia?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Con respeto y autocontrol, sin adoptar bandos ni alimentar controversias.",
+                  "ref": "Basada en los párrs. 14-17",
+                  "kind": "Comentario",
+                  "question": "¿Cómo actuar ante debates?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-3: ejemplo de Jesús; 4-9: no buscar poder político; 10-13: rechazar violencia; 14-18: conservar neutralidad.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Conducir el estudio sin convertirlo en un debate sobre partidos, países o personas. Destacar el respeto a las leyes, la compasión y la conducta pacífica. Pregunta auxiliar: ¿cómo puede nuestra forma de hablar reflejar nuestras convicciones sin faltar el respeto a otros?",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Igual que Jesús, apoyemos únicamente el Reino de Dios",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
+          "subtitle": "Mateo 6:10",
+          "overview": "1-3: ejemplo de Jesús; 4-9: no buscar poder político; 10-13: rechazar violencia; 14-18: conservar neutralidad. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 16,
+              "title": "Alabemos a Jehová por su Hijo, el Ungido",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_516_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_516_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 22,
+              "title": "¡Que venga el Reino que Dios ha establecido!",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_522_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_522_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "¿Qué aprendemos de la historia de Oholá y Oholibá?",
@@ -5139,7 +7853,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://www.jw.org/es/biblioteca/revistas/atalaya-estudio-diciembre-2026/",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026684",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }
@@ -5152,8 +7866,630 @@
         "at": {
           "title": "Preparémonos para mantenernos neutrales",
           "source": "w_S_202612_04.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "pilot",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1_2",
+                  "title": "Párrafos 1 y 2 · Por qué prepararnos ahora",
+                  "body": "El aumento de presiones relacionadas con conflictos y nacionalismo puede poner a prueba nuestras convicciones. Prepararnos con tiempo nos permite actuar serenamente y evitar decidir solo por temor en un momento difícil.",
+                  "ref": "Juan 17:16",
+                  "kind": "Comentario",
+                  "question": "¿Por qué prepararnos ahora?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 1 y 2"
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · Qué se examina",
+                  "body": "Veremos por qué podemos confiar en la ayuda de Jehová y cómo fortalecer nuestras convicciones ante situaciones como un llamamiento al servicio militar o la posibilidad de encarcelamiento.",
+                  "ref": "Párrafo 3",
+                  "kind": "Comentario",
+                  "question": "¿Qué se examina?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3"
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Cómo perseveraron los primeros cristianos",
+                  "body": "Confiaron en que Jehová les daría las fuerzas necesarias y mantuvieron su lealtad aun bajo oposición. El apoyo divino no siempre eliminó las pruebas, pero les permitió afrontarlas.",
+                  "ref": "Isaías 41:10; 2 Corintios 4:7",
+                  "kind": "Comentario",
+                  "question": "¿Cómo perseveraron los primeros cristianos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4"
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Cómo ve Jehová a los leales",
+                  "body": "Valora su fidelidad y les concede su aprobación. La Biblia relaciona el aguante con una condición aprobada y con la esperanza, por lo que podemos confiar en que sus esfuerzos no pasan inadvertidos.",
+                  "ref": "Salmo 18:25; Romanos 5:3-5",
+                  "kind": "Comentario",
+                  "question": "¿Cómo ve Jehová a los leales?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5"
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Qué responsabilidad personal tenemos",
+                  "body": "Nuestra convicción no puede depender únicamente de los ancianos o la familia. Cada uno debe comprender los principios bíblicos y preparar su conciencia para tomar decisiones responsables.",
+                  "ref": "1 Corintios 15:58",
+                  "kind": "Comentario",
+                  "question": "¿Qué responsabilidad personal tenemos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6"
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Por qué no tomar partido político",
+                  "body": "Porque apoyamos el Reino de Dios, que Jesús distinguió de los gobiernos humanos. Conviene estudiar los principios y aprender a explicar nuestras convicciones con respeto.",
+                  "ref": "Juan 18:36",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no tomar partido político?",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 18:36",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/18",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7"
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · Por qué no apoyar guerras",
+                  "body": "La enseñanza de Jesús sobre el amor y la neutralidad orienta la postura de sus discípulos. Esa convicción debe expresarse de manera pacífica, respetuosa y conforme a la conciencia personal.",
+                  "ref": "Juan 17:16",
+                  "kind": "Comentario",
+                  "question": "¿Por qué no apoyar guerras?",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 17:16",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8"
+                },
+                {
+                  "id": "p9",
+                  "title": "Párrafo 9 · Cómo prepararnos para explicar nuestras creencias",
+                  "body": "Podemos estudiar los principios, practicar una explicación breve y otra más detallada, y contestar con calma y respeto. Ante procedimientos concretos es importante conocer las leyes y buscar orientación jurídica competente.",
+                  "ref": "1 Pedro 3:15",
+                  "kind": "Comentario",
+                  "question": "¿Cómo prepararnos para explicar nuestras creencias?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 9"
+                },
+                {
+                  "id": "p10",
+                  "title": "Párrafo 10 · Qué beneficio puede tener la preparación",
+                  "body": "Una explicación clara y respetuosa permite que otros comprendan mejor nuestras convicciones, aunque no garantiza un resultado favorable. También nos ayuda a mantener la tranquilidad ante preguntas difíciles.",
+                  "ref": "Párrafo 10",
+                  "kind": "Comentario",
+                  "question": "¿Qué beneficio puede tener la preparación?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 10"
+                },
+                {
+                  "id": "p11",
+                  "title": "Párrafo 11 · Qué objetivo tener ante un encarcelamiento",
+                  "body": "Mantener fuerte nuestra amistad con Jehová. Podemos recordar que la fidelidad no se mide por la facilidad de nuestras circunstancias y pedirle la fortaleza necesaria para afrontar lo que ocurra.",
+                  "ref": "Apocalipsis 2:10",
+                  "kind": "Comentario",
+                  "question": "¿Qué objetivo tener ante un encarcelamiento?",
+                  "resources": [
+                    {
+                      "label": "LEA: Apocalipsis 2:10",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/66/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 11"
+                },
+                {
+                  "id": "p12",
+                  "title": "Párrafo 12 · Por qué adquirir buenos hábitos de estudio",
+                  "body": "Los hábitos cultivados en condiciones normales pueden sostenernos cuando cambian las circunstancias. Memorizar ideas bíblicas y aprender a meditar facilita aprovechar el material que tengamos disponible.",
+                  "ref": "Párrafo 12",
+                  "kind": "Comentario",
+                  "question": "¿Por qué adquirir buenos hábitos de estudio?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 12"
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Cómo fomentar la paz",
+                  "body": "Podemos aprender desde ahora a convivir con personas diferentes, perdonar y controlar nuestras reacciones. Esa práctica ayuda a evitar que las tensiones de un ambiente difícil dañen nuestras relaciones.",
+                  "ref": "Mateo 5:9; Romanos 12:18",
+                  "kind": "Comentario",
+                  "question": "¿Cómo fomentar la paz?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13"
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Qué ayuda frente al desánimo",
+                  "body": "Interesarnos por los demás y buscar oportunidades de animarlos puede darnos propósito. No implica negar nuestra propia angustia; también es importante aceptar apoyo cuando lo necesitamos.",
+                  "ref": "Filipenses 2:4",
+                  "kind": "Comentario",
+                  "question": "¿Qué ayuda frente al desánimo?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14"
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Por qué orar por sabiduría desde ahora",
+                  "body": "No podemos prever todas las situaciones. La costumbre de orar y examinar principios nos prepara para responder a problemas imprevistos sin dejarnos llevar únicamente por la presión del momento.",
+                  "ref": "Santiago 1:5",
+                  "kind": "Comentario",
+                  "question": "¿Por qué orar por sabiduría desde ahora?",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:5",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15"
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Qué han hecho muchos hermanos en prisión",
+                  "body": "Según el artículo, algunos han seguido hablando de la Biblia, escribiendo cartas o manteniendo actividades espirituales permitidas por sus circunstancias. Su ejemplo muestra el valor de conservar hábitos de servicio.",
+                  "ref": "Mateo 28:19, 20",
+                  "kind": "Comentario",
+                  "question": "¿Qué han hecho muchos hermanos en prisión?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16"
+                },
+                {
+                  "id": "p17",
+                  "title": "Párrafo 17 · Por qué cuidar la amistad con Jehová",
+                  "body": "Las pruebas pueden fortalecer la fe, pero no lo hacen automáticamente. Es importante mantener hábitos espirituales, buscar apoyo y seguir tomando decisiones que protejan nuestra relación con Dios.",
+                  "ref": "1 Pedro 1:6, 7",
+                  "kind": "Comentario",
+                  "question": "¿Por qué cuidar la amistad con Jehová?",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Pedro 1:6, 7",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/60/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 17"
+                },
+                {
+                  "id": "p18",
+                  "title": "Párrafo 18 · Cómo apoyar a un joven",
+                  "body": "Una familia puede practicar conversaciones respetuosas en las que el joven aprenda a explicar por sí mismo sus convicciones. El objetivo es ayudarlo a comprender, no sustituir su conciencia ni tomar decisiones por él.",
+                  "ref": "Párrafo 18",
+                  "kind": "Comentario",
+                  "question": "¿Cómo apoyar a un joven?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 18"
+                },
+                {
+                  "id": "p19",
+                  "title": "Párrafo 19 · Cómo prepararse en familia",
+                  "body": "Hablar de las preocupaciones, orar juntos y planificar con realismo las necesidades prácticas y emocionales de la familia. Anticipar responsabilidades y vías de apoyo puede reducir incertidumbre.",
+                  "ref": "Párrafo 19",
+                  "kind": "Comentario",
+                  "question": "¿Cómo prepararse en familia?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 19"
+                },
+                {
+                  "id": "p20",
+                  "title": "Párrafo 20 · Cómo apoyar desde la congregación",
+                  "body": "Mantener contacto mediante visitas o cartas cuando estén autorizadas, atender necesidades básicas y acompañar a las familias. El apoyo debe adaptarse a sus necesidades y respetar los procedimientos correspondientes.",
+                  "ref": "Hebreos 13:3; Santiago 2:15, 16",
+                  "kind": "Comentario",
+                  "question": "¿Cómo apoyar desde la congregación?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 20"
+                },
+                {
+                  "id": "p21",
+                  "title": "Párrafo 21 · Qué decisión queremos mantener",
+                  "body": "Seguir confiando en Jehová y su Reino de forma pacífica, sin permitir que las presiones determinen nuestras convicciones. La esperanza nos anima a perseverar y ayudar a otros.",
+                  "ref": "Daniel 2:44",
+                  "kind": "Comentario",
+                  "question": "¿Qué decisión queremos mantener?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 21"
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA",
+              "items": [
+                {
+                  "id": "r7",
+                  "title": "Juan 18:36",
+                  "body": "La declaración de Jesús explica la naturaleza de su Reino y la conducta pacífica de sus discípulos.",
+                  "ref": "Párrafo(s) 7",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 18:36",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/18",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r8",
+                  "title": "Juan 17:16",
+                  "body": "No ser parte del mundo es una convicción que orienta la conducta, sin justificar falta de respeto a otras personas.",
+                  "ref": "Párrafo(s) 8",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Juan 17:16",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/43/17",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r11",
+                  "title": "Apocalipsis 2:10",
+                  "body": "La exhortación a mantener fidelidad reconoce la realidad de las pruebas y ofrece esperanza.",
+                  "ref": "Párrafo(s) 11",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Apocalipsis 2:10",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/66/2",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r15",
+                  "title": "Santiago 1:5",
+                  "body": "La petición de sabiduría permite afrontar decisiones nuevas con humildad.",
+                  "ref": "Párrafo(s) 15",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:5",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r17",
+                  "title": "1 Pedro 1:6, 7",
+                  "body": "La comparación con un metal refinado destaca el valor de una fe probada.",
+                  "ref": "Párrafo(s) 17",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: 1 Pedro 1:6, 7",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/60/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y recuadros",
+              "items": [
+                {
+                  "id": "v0",
+                  "title": "Información útil",
+                  "body": "El recuadro reúne recursos oficiales para investigar las convicciones y explicarlas con claridad.",
+                  "ref": "Párrafo(s) 7 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v1",
+                  "title": "Servicio civil obligatorio",
+                  "body": "El recuadro distingue situaciones que requieren examinar cuidadosamente las circunstancias, la ley y la conciencia individual.",
+                  "ref": "Párrafo(s) 8 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v2",
+                  "title": "Cuando no está clara la decisión",
+                  "body": "La investigación, oración y reflexión ayudan a tomar una decisión propia.",
+                  "ref": "Párrafo(s) 15 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v3",
+                  "title": "Actividad espiritual en prisión",
+                  "body": "La imagen muestra el valor de conservar hábitos espirituales en circunstancias limitadas.",
+                  "ref": "Párrafo(s) 16 · ver material visual en publicación",
+                  "kind": "Análisis de recurso visual",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Repaso · 1",
+                  "body": "Confiar en Jehová, comprender las convicciones personales y fortalecer hábitos espirituales.",
+                  "ref": "Basada en los párrs. 4-6",
+                  "kind": "Comentario",
+                  "question": "¿Qué ayuda a ser leales?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Repaso · 2",
+                  "body": "Estudiar, practicar explicaciones respetuosas, orar y cultivar cualidades que permitan afrontar dificultades.",
+                  "ref": "Basada en los párrs. 7-17",
+                  "kind": "Comentario",
+                  "question": "¿Cómo prepararnos?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Repaso · 3",
+                  "body": "Prepararnos en familia, mantener contacto y ofrecer ayuda práctica y emocional.",
+                  "ref": "Basada en los párrs. 18-20",
+                  "kind": "Comentario",
+                  "question": "¿Cómo apoyar a otros?",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Hilo argumental",
+                  "body": "1-6: convicción y preparación; 7-10: servicio militar; 11-17: prisión; 18-21: apoyo de familia y congregación.",
+                  "ref": "Estructura del artículo",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Prioridades y preguntas auxiliares",
+                  "body": "Centrarse en el valor de estudiar, orar y mantener la paz; no pedir al auditorio que relate situaciones personales delicadas. Evitar interpretar procedimientos legales específicos o sustituir la conciencia de otros. Destacar 6, 9, 15 y 19-20.",
+                  "ref": "Orientación personal",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Artículo de estudio · Preparémonos para mantenernos neutrales",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
+          "subtitle": "Juan 18:36",
+          "overview": "1-6: convicción y preparación; 7-10: servicio militar; 11-17: prisión; 18-21: apoyo de familia y congregación. Preguntas de consulta en redacción propia y comentarios originales basados en el RTF aportado. Falta cotejo final de imágenes, medios directos y texto literal privado.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 126,
+              "title": "Siempre fuertes, fieles y firmes",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_626_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_626_VIDEO",
+              "placement": "opening"
+            },
+            {
+              "position": "Conclusión",
+              "number": 38,
+              "title": "Jehová te cuidará",
+              "url": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_538_VIDEO",
+              "mediaPage": "https://www.jw.org/finder?wtlocale=S&lank=pub-sjjm_538_VIDEO",
+              "placement": "closing"
+            }
+          ]
         },
         "vmc": {
           "title": "Aprendamos de cómo los israelitas trataron a otras naciones",
@@ -5171,7 +8507,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://www.jw.org/es/biblioteca/revistas/atalaya-estudio-diciembre-2026/",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026685",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }

@@ -45,3 +45,5 @@ Diciembre: los tres artículos restantes tienen comentarios y materiales de apoy
 Activación privada de referencias: paquete AES-256-GCM private-refs-dic-ene.aes.json. La clave se entrega exclusivamente al usuario, nunca se almacena en GitHub. El fragmento #refs=CLAVE permite descifrar e importar localmente y se elimina de la URL al finalizar. En una PWA iOS con almacenamiento separado, usar Biblioteca > Activar referencias privadas y pegar el enlace. No se envía la clave al servidor.
 
 Biblioteca muestra referencias originales realmente guardadas en este dispositivo. Nuevos estudios en revisión: VMC 7–13 dic 2026 y Atalaya 11–17 ene 2027. El paquete privado anterior no se modifica.
+
+0.5.4: Seis Atalayas de enero y febrero en revisión; referencias privadas originales previas preservadas.

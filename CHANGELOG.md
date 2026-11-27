@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.4 — 27-11-2026 · Atalayas de enero y febrero
+
+- Seis estudios nuevos: 18 y 25 de enero; 1, 8, 15 y 22 de febrero. Comentarios por grupo, textos LEA, análisis visual, repaso y conductor.
+- Se mantienen en revisión; las preguntas son de consulta en redacción propia, los enlaces remiten a la fuente y las canciones aún no tienen descargas verificadas.
+- No se modifica el paquete privado ni los estudios ya existentes.
+
 ## 0.5.3 — 27-11-2026 · Nuevas reuniones y comprobación local de referencias
 
 - Vida y Ministerio del 7–13 de diciembre: programa oficial, discurso, perlas, lectura, tres demostraciones, capítulo 20 de Sansón y cierre; en revisión.
