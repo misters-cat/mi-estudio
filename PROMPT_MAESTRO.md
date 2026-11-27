@@ -356,3 +356,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 
 ## Anexo v0.4.14 · texto literal privado
 - El usuario requiere texto exacto de las referencias, no síntesis. Extraerlo únicamente de publicaciones aportadas por el usuario, conservando redacción y orden. Generar un archivo privado mi-estudio-exact-refs-v1 con entradas vinculadas por week, meeting, section, item y label; incluir text y source. No incorporar transcripciones extensas a la biblioteca pública de GitHub. Cuando falte el texto, indicar pendiente y conservar el enlace oficial; no presentar una síntesis como texto original. Este anexo sustituye la presentación de síntesis de v0.4.13.
+
+
+## Anexo v0.5.2 · activación privada
+- Preparar paquetes privados autenticados AES-256-GCM con claves aleatorias independientes. No publicar claves ni textos originales en claro. La activación descifra localmente y conserva referencias previamente guardadas. Verificar coincidencias por ID antes de distribuir. Nunca afirmar que se modificó el almacenamiento del iPhone hasta que el usuario active el paquete.

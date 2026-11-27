@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.2 — 27-11-2026 · Activación privada de referencias originales
+
+- Paquete de 221 referencias originales cifrado con AES-256-GCM; solo se publica el contenido cifrado, sin clave ni transcripciones legibles.
+- Activación mediante enlace privado o código en Biblioteca; descifrado e importación exclusivamente en el dispositivo. No requiere seleccionar archivos.
+- Se conservan los textos originales previamente guardados, comentarios y progreso. La importación manual permanece como alternativa.
+
 ## 0.5.1 — 27-11-2026 · Atalayas restantes de diciembre
 
 - Preparación de los artículos del 14–20, 21–27 y 28 de diciembre–3 de enero, con comentarios por grupo de párrafos, textos LEA, imágenes oficiales, recuadros, repaso y orientación para el conductor.

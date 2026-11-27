@@ -1,4 +1,4 @@
-# Mi Estudio v0.5.1
+# Mi Estudio v0.5.2
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -41,3 +41,5 @@ Las referencias originales se conservan privadamente en state.exactRefs. Importa
 Contenido: La Atalaya del 7–13 de diciembre de 2026 preparada a partir de w_S_202610_02.rtf y WOL 2026601. Referencias literales privadas postergadas; no se incorporan transcripciones a GitHub.
 
 Diciembre: los tres artículos restantes tienen comentarios y materiales de apoyo; estado pilot hasta validar medios y completar revisión. Las transcripciones originales se mantienen en un JSON privado.
+
+Activación privada de referencias: paquete AES-256-GCM private-refs-dic-ene.aes.json. La clave se entrega exclusivamente al usuario, nunca se almacena en GitHub. El fragmento #refs=CLAVE permite descifrar e importar localmente y se elimina de la URL al finalizar. En una PWA iOS con almacenamiento separado, usar Biblioteca > Activar referencias privadas y pegar el enlace. No se envía la clave al servidor.
