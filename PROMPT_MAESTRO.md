@@ -330,3 +330,8 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 ## Anexo multimedia (v0.4.5)
 - Cotejar las canciones y los videos con el programa oficial; colocarlos en su posición real. Usar songs[].placement (opening, section:ID, closing) y songs[].mediaPage (página oficial de audio/video). Para videos, usar media en la sección o asignación correspondiente con title y url oficiales; también admite meeting.media con placement. Nunca inventar recursos ni confundir ilustraciones con videos. Si la reunión no asigna videos, no añadirlos.
 - No republicar ni incrustar archivos remotos de jw.org; enlazar al reproductor oficial y permitir reproducción local de archivos elegidos por el usuario. No subir ni almacenar esos archivos. Conservar el resto de la preparación y su historial.
+
+
+## Anexo v0.4.6
+- Respetar el orden de Tesoros: discurso y meditación, perla oficial, todas las perlas adicionales agrupadas en orden bíblico, lectura al final. No cambiar IDs al reordenar.
+- Los campos audioUrl/videoUrl solo se completan con enlaces públicos oficiales MP3/MP4 verificados en las opciones de descarga. La app carga el archivo temporalmente a petición del usuario para uso personal, sin redistribuirlo, almacenarlo en servidores ni eludir restricciones. Mantener enlace a la fuente y alternativa local. Este anexo reemplaza la indicación anterior de limitar la reproducción interna a selección manual.

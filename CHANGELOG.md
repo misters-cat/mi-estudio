@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.6 — 27-11-2026 · Orden de perlas y reproductor integrado
+
+- Orden oficial de Tesoros: discurso y meditación, perla oficial, perlas adicionales en orden bíblico y lectura al final.
+- Mini reproductor con Audio y Video para las cinco canciones, usando enlaces públicos oficiales de descarga y carga temporal bajo solicitud personal.
+- Preparado para reproducir videos de asignaciones con URL oficial MP4 verificada; alternativa a JW.ORG o archivo local si la carga falla.
+- Sin reubicar botones ni alterar comentarios, IDs o progreso. Sin archivos multimedia en el repositorio.
+
 ## 0.4.5 — 27-11-2026 · Multimedia en el orden de la reunión
 
 - Canciones plegables al inicio, en Nuestra vida cristiana y al cierre según el programa oficial.

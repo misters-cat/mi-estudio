@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.5
+# Mi Estudio v0.4.6
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -19,3 +19,5 @@ El botón Copiar conserva su ubicación original debajo del comentario, junto a 
 Cada pregunta tiene un encabezado alternado azul/lila según su posición original. La perla oficial usa ámbar. Al preparar un elemento, el verde prevalece. No se modifica la ubicación de los controles.
 
 Multimedia: songs[].placement admite opening, section:ID o closing; songs[].mediaPage apunta a una página oficial con el reproductor de origen. Secciones e ítems pueden contener media: [{title,url}] con enlaces oficiales, o meeting.media con placement opening, section:ID, item:SECCION:ITEM o closing. Reproductor local temporal HTML5 mediante archivos elegidos por el usuario; sin subir, almacenar ni obtener automáticamente archivos de JW.ORG. Al cerrar el desplegable se pausa; al redibujar la vista se libera la URL temporal. El navegador determina los formatos compatibles.
+
+Actualización multimedia: audioUrl y videoUrl permiten cargar MP3/MP4 desde enlaces públicos oficiales verificados mediante una solicitud del usuario y reproducirlos localmente con URL temporal. No se alojan archivos ni se usa proxy; si CORS/red impide la carga, se ofrece JW.ORG o archivo local. La sección Tesoros conserva su orden oficial y todos sus IDs.
