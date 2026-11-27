@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.3.1 — 27-11-2026 · Preparación visual y secciones plegables
+
+- Cada comentario preparado cambia a verde, con botón reversible e indicador de progreso.
+- Las preguntas y secciones pueden mostrarse u ocultarse individualmente; también se puede expandir o contraer toda la reunión.
+- Se conserva la pregunta visible al ocultar la respuesta, y se recuerda el plegado localmente.
+- Compatibilidad con modo oscuro, búsqueda, impresión y notas existentes.
+
 ## 0.3 — 27-11-2026 · Color y biblioteca de estudio
 
 - Acentos de color por reunión y sección, tarjetas con fondos suaves y transiciones discretas.
