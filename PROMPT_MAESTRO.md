@@ -319,3 +319,9 @@ Prioriza siempre la fidelidad bíblica, la calidad de los comentarios, la natura
 Responde primero, explica después, investiga cuando aporte valor y evita rellenar contenido innecesariamente.
 
 El resultado debe ser una guía de preparación completa, confiable y agradable de estudiar.
+
+## Anexo operativo para Mi Estudio (v0.4.1)
+- Conservar IDs de semana, reunión, sección e ítem; aumentar revision cuando cambie el contenido.
+- Mostrar pregunta y datos de asignación antes de la respuesta personal; distinguir preguntas oficiales de preguntas de reflexión creadas para las perlas.
+- Incluir enlaces oficiales verificables para canciones, textos bíblicos, publicaciones, lecciones y cada imagen en el elemento correspondiente. Los enlaces a imágenes sustituyen la incrustación en el sitio público; no republicar material protegido. No inventar URLs ni referencias.
+- Mantener separado el comentario personal de la fuente; el botón Copiar solo copia el comentario. Registrar las mejoras en CHANGELOG.md y en el historial de la aplicación.

@@ -1,5 +1,13 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.1 — 27-11-2026 · Referencias, canciones e imágenes oficiales
+
+- Ficha de asignación, preguntas y referencias antes de la preparación personal, con enlaces a fuentes oficiales.
+- Cinco canciones con accesos directos al cancionero; enlaces de lectura bíblica y de las lecciones de Maestros.
+- Imágenes oficiales vinculadas en sus preguntas y asignaciones, sin republicar archivos de jw.org.
+- Preguntas de reflexión para las perlas personales; revisión de los ejemplos de revisita según las lecciones 7 y 8.
+- Se mantienen los IDs de estudio, el plegado y el progreso. La semana piloto sigue en revisión.
+
 ## 0.4 — 27-11-2026 · Verificación de la semana piloto
 
 - Preguntas oficiales de La Atalaya y del Estudio Bíblico verificadas contra los RTF; numeración de textos normalizada.
