@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.10 — 27-11-2026 · Reproducción directa y recarga de versión
+
+- Audio y video usan elementos multimedia nativos con la URL oficial, sin fetch ni conversión a Blob para recursos remotos.
+- Al seleccionar Audio o Video se intenta iniciar la reproducción mediante el gesto del usuario; se mantienen los controles nativos.
+- Mensajes diferenciados por formato y código de error del navegador, con acceso oficial alternativo.
+- El botón Actualizar recarga con parámetros de versión y tiempo para reducir el riesgo de reutilizar una interfaz antigua. Sin cambios en las reuniones ni datos personales.
+
 ## 0.4.9 — 27-11-2026 · Corrección de reproducción MP3
 
 - Los audios MP3 se cargan mediante el reproductor nativo HTML5, sin descarga previa mediante fetch ni conversión a Blob.
