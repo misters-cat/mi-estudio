@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4 — 27-11-2026 · Verificación de la semana piloto
+
+- Preguntas oficiales de La Atalaya y del Estudio Bíblico verificadas contra los RTF; numeración de textos normalizada.
+- Revisión de respuestas, recuadros, lecciones, asignaciones y referencias de la semana del 4 al 10 de enero.
+- Enlaces directos a publicaciones oficiales en WOL, con descripciones de imágenes y acceso a los originales.
+- La semana continúa en revisión: imágenes no incrustadas, investigación adicional y ensayo de duración pendientes.
+
 ## 0.3.1 — 27-11-2026 · Preparación visual y secciones plegables
 
 - Cada comentario preparado cambia a verde, con botón reversible e indicador de progreso.

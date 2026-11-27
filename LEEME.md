@@ -1,4 +1,4 @@
-# Mi Estudio v0.3.1
+# Mi Estudio v0.4
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -9,3 +9,5 @@ La biblioteca se actualiza automáticamente o desde Buscar actualizaciones. Aume
 21 semanas indexadas. Semana del 4 al 10 de enero de 2027: preparación piloto ampliada, pendiente de verificación de preguntas oficiales, referencias, imágenes y duración de asignaciones. No marcar como lista hasta completar la revisión.
 
 La interfaz permite plegar preguntas y secciones, expandir o contraer toda la reunión y distinguir elementos preparados en verde. Las preferencias de plegado se guardan localmente; la impresión incluye el contenido plegado de los elementos filtrados.
+
+La semana piloto tiene preguntas cotejadas con los RTF, enlaces oficiales y comentarios revisados. No se han incorporado imágenes originales ni verificado la duración mediante ensayo; no marcar como lista todavía.

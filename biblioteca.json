@@ -84,7 +84,7 @@
                   "body": "a) Los dos nos advierten del peligro, pero un detector de humo reacciona cuando ya hay humo; la conciencia puede alertarnos antes de cometer un pecado. b) Si un joven descubre que sus nuevos amigos beben demasiado, su conciencia puede advertirle que esa amistad podría perjudicarlo espiritualmente.",
                   "ref": "Santiago 1:14, 15",
                   "kind": "Comentario",
-                  "question": "a) ¿En qué se parecen la conciencia y un detector de humo, y en qué se diferencian? b) Explica con una situación hipotética cómo nos protege la conciencia."
+                  "question": "a) ¿En qué se parecen la conciencia y un detector de humo, y en qué se diferencian? (Mira también la imagen). b) Explica con una situación hipotética cómo nos protege la conciencia."
                 },
                 {
                   "id": "p56",
@@ -116,7 +116,7 @@
                   "body": "Un hermano participa en un brindis que celebra un logro laboral. Otro no participa porque el suyo tiene un sentido nacionalista. Ambos examinan sus propias circunstancias y motivos, en lugar de copiar la decisión del otro, y procuran actuar de acuerdo con la voluntad de Jehová.",
                   "ref": "Gálatas 6:4",
                   "kind": "Comentario",
-                  "question": "¿Cómo aplican dos hermanos Gálatas 6:4 al tomar una decisión sobre el brindis?"
+                  "question": "¿Cómo aplican dos hermanos Gálatas 6:4 al tomar una decisión sobre el brindis? (Mira también las imágenes)."
                 },
                 {
                   "id": "p1011",
@@ -124,7 +124,7 @@
                   "body": "El alimento sólido incluye las verdades profundas y los principios bíblicos. Al estudiarlos y aplicarlos, entrenamos nuestra capacidad para distinguir lo correcto de lo incorrecto. Así podemos decidir con madurez incluso cuando no encontramos una regla específica para nuestra situación.",
                   "ref": "Hebreos 5:13, 14",
                   "kind": "Comentario",
-                  "question": "Según Hebreos 5:13, 14, ¿qué relación hay entre el alimento sólido y la conciencia?"
+                  "question": "Según Hebreos 5:13, 14, ¿qué relación hay entre el “alimento sólido” y la conciencia?"
                 },
                 {
                   "id": "p12",
@@ -132,7 +132,7 @@
                   "body": "Las personas maduras conocen la forma de pensar de Jehová y tienen en cuenta cómo le afectan sus decisiones. La práctica consiste en aplicar los principios bíblicos una y otra vez. De ese modo, el discernimiento se fortalece progresivamente, no solo cuando aparece una decisión difícil.",
                   "ref": "Hebreos 5:14",
                   "kind": "Comentario",
-                  "question": "¿Qué quieren decir las expresiones «personas maduras» y «con la práctica»?"
+                  "question": "¿Qué quieren decir las expresiones “personas maduras” y “con la práctica”, que encontramos en Hebreos 5:14?"
                 },
                 {
                   "id": "p13",
@@ -145,10 +145,10 @@
                 {
                   "id": "p14",
                   "title": "Párrafo 14 · Malos ejemplos",
-                  "body": "a) Eva permitió que la ambición y el orgullo afectaran su juicio, mientras Adán puso su deseo de estar con ella por encima de obedecer a Jehová. b) Salomón, Uzías, Guehazí, Judas y Ananías y Safira son otros ejemplos de cómo los malos deseos pueden dañar la conciencia.",
+                  "body": "a) Eva dejó que la codicia y el orgullo distorsionaran su juicio; Adán actuó con egoísmo y prefirió estar con Eva antes que agradar a Jehová.\nb) Los israelitas, Salomón, Uzías, Guehazí, Judas Iscariote, Ananías y Safira. Sus casos demuestran que conocer a Jehová no basta si permitimos que los malos deseos moldeen la conciencia.",
                   "ref": "",
                   "kind": "Comentario",
-                  "question": "a) ¿Por qué Adán y Eva no hicieron caso a su conciencia? b) Menciona personajes bíblicos que no educaron bien su conciencia."
+                  "question": "a) ¿Por qué Adán y Eva no hicieron caso a su conciencia? b) Menciona personajes bíblicos que no educaron bien su conciencia (mira el recuadro “No educaron su conciencia”)."
                 },
                 {
                   "id": "p15",
@@ -161,10 +161,10 @@
                 {
                   "id": "p16",
                   "title": "Párrafo 16 · Cuándo resulta especialmente útil",
-                  "body": "La conciencia es especialmente útil cuando la Biblia no establece una regla concreta. Si la hemos educado con sus principios, podremos decidir de una manera que honre a Jehová, sin imponer nuestro criterio a los demás ni juzgarnos con dureza innecesaria.",
+                  "body": "Resulta especialmente útil cuando no hay una norma bíblica específica sobre una situación. Si educamos nuestra conciencia con los principios de la Biblia, nos ayudará a elegir lo que agrada a Jehová, aunque nadie pueda indicarnos de antemano qué decisión tomar.",
                   "ref": "1 Corintios 10:31",
                   "kind": "Comentario",
-                  "question": "¿Cuándo es especialmente útil la guía que nos da la conciencia?"
+                  "question": "¿Cuándo es especialmente útil la guía que nos da la conciencia? (Mira el recuadro “Cómo nos ayuda una conciencia educada con la Biblia”)."
                 },
                 {
                   "id": "p17",
@@ -224,30 +224,32 @@
               "items": [
                 {
                   "id": "v34",
-                  "title": "Párrafos 3 y 4 · Detector de humo",
-                  "body": "La comparación permite apreciar que una conciencia educada no tiene que esperar a que el daño sea evidente: puede alertarnos antes de tomar una mala decisión.",
-                  "ref": "Párrs. 3-4. Imagen original pendiente.",
-                  "kind": "Análisis de ilustración"
+                  "title": "Imagen · Detector de humo (párrs. 3, 4)",
+                  "body": "La descripción del RTF muestra a un hombre que lava platos, oye la alarma y descubre humo en el horno. La comparación destaca la ventaja de la conciencia: puede alertarnos antes de que nuestra conducta cause daño espiritual.",
+                  "ref": "Descripción y leyenda oficiales en w26 noviembre, párrs. 3-4.",
+                  "kind": "Análisis de ilustración",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026642"
                 },
                 {
                   "id": "v9",
                   "title": "Párrafo 9 · Dos decisiones diferentes",
-                  "body": "En los dos casos hay un brindis en un contexto laboral, pero no tienen el mismo significado. La diferencia está en el motivo y las circunstancias. Esto refuerza la responsabilidad de examinar nuestras propias decisiones.",
-                  "ref": "Párr. 9; Gálatas 6:4. Imágenes originales pendientes.",
-                  "kind": "Análisis de ilustración"
+                  "body": "En la primera escena un hermano celebra un logro de la empresa; en la segunda, un jefe señala una bandera y otro hermano no levanta su copa. La diferencia de significado y motivos explica por qué los dos pueden decidir de manera distinta y respetar los principios.",
+                  "ref": "Descripción y leyenda oficiales, párr. 9; Gálatas 6:4.",
+                  "kind": "Análisis de ilustración",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026642"
                 },
                 {
                   "id": "v14",
                   "title": "Párrafo 14 · No educaron su conciencia",
-                  "body": "El relato de Uzías permite examinar cómo el orgullo puede llevar a una persona a pasar por alto los límites que Dios ha establecido. Conocer las normas no sustituye el esfuerzo por aplicarlas.",
-                  "ref": "2 Crónicas 26:3-19; recuadro del párr. 14.",
+                  "body": "El recuadro reúne seis ejemplos: israelitas (Sal. 106:7, 13, 14); Salomón (1 Rey. 11:1-10); Uzías (2 Crón. 26:3-19); Guehazí (2 Rey. 5:20-27); Judas (Juan 12:2-7); Ananías y Safira (Hech. 5:1-10). Una aplicación es detectar el orgullo, la codicia o el egoísmo antes de que alteren nuestro juicio.",
+                  "ref": "Recuadro «No educaron su conciencia», párr. 14.",
                   "kind": "Recuadro"
                 },
                 {
                   "id": "v16",
                   "title": "Párrafo 16 · Una conciencia educada con la Biblia",
-                  "body": "Una conciencia educada también nos ayuda a evitar ser excesivamente exigentes con nosotros mismos y a respetar la responsabilidad de cada hermano. No debemos confundir nuestras preferencias con normas para todos.",
-                  "ref": "Eclesiastés 7:16; Romanos 14:10-12; Gálatas 6:4, 5.",
+                  "body": "Seis beneficios: evita el rigor exagerado y la culpa excesiva; nos guía a nosotros mismos sin juzgar al prójimo; fomenta respeto por las decisiones ajenas; facilita elegir lo que agrada a Jehová sin una norma concreta; y nos mueve a cuidar el efecto de nuestra conducta en otros hermanos.",
+                  "ref": "Recuadro del párr. 16: Ec. 7:16; Sal. 38:4; 130:3, 4; Rom. 14:10-12; Sant. 4:12; Gál. 6:4, 5; Ec. 12:14; Mat. 18:6; 1 Cor. 8:12, 13.",
                   "kind": "Recuadro"
                 }
               ]
@@ -261,21 +263,24 @@
                   "title": "Qué es la conciencia y cómo nos ayuda",
                   "body": "Es la capacidad de evaluar lo correcto y lo incorrecto. Bien educada, nos advierte de peligros y nos mueve a elegir lo que agrada a Jehová.",
                   "ref": "Basada en los párrs. 1-4.",
-                  "kind": "Comentario"
+                  "kind": "Comentario",
+                  "question": "¿Qué es la conciencia, y cómo nos ayuda a agradar a Jehová?"
                 },
                 {
                   "id": "rep2",
                   "title": "El significado de Hebreos 5:14",
                   "body": "Los principios y las verdades profundas de la Biblia nos ayudan a entrenar el discernimiento mediante su aplicación habitual.",
                   "ref": "Basada en los párrs. 10-12.",
-                  "kind": "Comentario"
+                  "kind": "Comentario",
+                  "question": "¿Qué quiere decir Hebreos 5:14?"
                 },
                 {
                   "id": "rep3",
                   "title": "Decisiones sin una norma concreta",
                   "body": "Podemos examinar los principios pertinentes, las circunstancias y nuestros motivos, respetando la responsabilidad personal de otros cristianos.",
                   "ref": "Basada en los párrs. 7-9, 16-17.",
-                  "kind": "Comentario"
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos ayuda la conciencia a tomar buenas decisiones en asuntos sobre los que la Biblia no dice nada?"
                 }
               ]
             },
@@ -305,11 +310,46 @@
                   "kind": "Conducción"
                 }
               ]
+            },
+            {
+              "id": "extra",
+              "title": "Comentarios adicionales",
+              "items": [
+                {
+                  "id": "x1",
+                  "title": "Párrafo 1 · La conciencia se educa",
+                  "body": "Romanos 2:14, 15 permite distinguir entre poseer conciencia y haberla entrenado. No basta con que una decisión nos haga sentir tranquilos; necesitamos comparar nuestro criterio con los principios de la Biblia.",
+                  "ref": "Romanos 2:14, 15; párrs. 1 y 13.",
+                  "kind": "Comentario adicional"
+                },
+                {
+                  "id": "x7",
+                  "title": "Párrafo 7 · Comprender la voluntad de Jehová",
+                  "body": "El consejo de Efesios no se limita a evitar la insensatez. Nos anima a buscar activamente lo que Dios desea. Antes de decidir, puedo pensar qué principios se aplican y qué efecto tendrá mi elección.",
+                  "ref": "Efesios 5:15-17.",
+                  "kind": "Comentario adicional"
+                },
+                {
+                  "id": "x12",
+                  "title": "Párrafo 12 · La práctica",
+                  "body": "El discernimiento se fortalece con el uso. Una decisión cotidiana es una oportunidad de entrenar la conciencia; no hace falta esperar a enfrentar una situación especialmente difícil.",
+                  "ref": "Hebreos 5:14.",
+                  "kind": "Comentario adicional"
+                },
+                {
+                  "id": "x16",
+                  "title": "Párrafo 16 · No juzgar a otros",
+                  "body": "Romanos 14:10-12 dirige la atención a nuestra propia responsabilidad ante Dios. Me ayuda a respetar decisiones distintas de la mía cuando son compatibles con los principios bíblicos.",
+                  "ref": "Romanos 14:10-12; Gálatas 6:4, 5.",
+                  "kind": "Comentario adicional"
+                }
+              ]
             }
           ],
           "subtitle": "Efesios 5:17 · Educar y proteger la conciencia",
-          "revision": 1,
-          "overview": "Efesios 5:17 · Educar y proteger la conciencia para comprender la voluntad de Jehová y tomar decisiones que le agraden."
+          "revision": 2,
+          "overview": "Efesios 5:17 · Canciones 36 (Cuidemos nuestro corazón) y 159 (Demos gloria a Jehová). Tema: educar y proteger la conciencia para comprender la voluntad de Jehová.",
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026642"
         },
         "vmc": {
           "title": "«Tal vez presten atención»",
@@ -323,16 +363,17 @@
                 {
                   "id": "t1",
                   "title": "1 · «Tal vez presten atención» · 10 min",
-                  "body": "[Introducción]\n¿Alguna vez hemos preparado con cariño una conversación para el ministerio, pero cuando llegamos a la puerta nadie quiere escucharnos? Quizás volvemos a casa preguntándonos si nuestro esfuerzo valió la pena. Ezequiel recibió una asignación que nos ayuda a mantener una actitud positiva cuando la reacción de las personas no es la que esperamos.\n\n[1. Jehová sabía que Ezequiel predicaría a un pueblo rebelde]\nLeamos Ezequiel 12:1, 2. Jehová no le prometió que todos iban a escucharlo. Le explicó que vivía entre personas que tenían ojos y oídos, pero que no querían prestar atención. Saberlo le ayudaría a comprender que el rechazo no era necesariamente una señal de que estuviera cumpliendo mal su asignación.\n\nLa referencia de La Atalaya de noviembre de 2022 explica la importancia de recordar quién había enviado a Ezequiel. Jehová conocía las dificultades de su profeta. Pensemos en la tranquilidad que puede darnos recordar que él también conoce las nuestras.\n\nImaginemos que alguien nos pide entregar un mensaje importante. Llegamos a la dirección correcta, tratamos con respeto a la persona y procuramos transmitir el mensaje con claridad. Si ella decide no recibirlo, eso no significa que el mensaje haya perdido su valor ni que hayamos incumplido nuestra responsabilidad.\n\nDesde luego, podemos seguir mejorando nuestra forma de conversar y enseñar. Pero no debemos medir nuestra fidelidad únicamente por la cantidad de personas que nos escuchan. Predicamos porque amamos a Jehová y al prójimo. Esa convicción puede sostenernos cuando encontramos indiferencia.\n\n[2. Jehová mantenía abierta la posibilidad de que algunos prestaran atención]\nLeamos Ezequiel 12:3-6. Jehová pidió a Ezequiel que preparara el equipaje de un desterrado y realizara acciones visibles delante de la gente. Fijémonos en la expresión del versículo 3: tal vez prestaran atención. Aunque conocía la actitud del pueblo, Jehová seguía ofreciéndole una oportunidad de escuchar.\n\n¿Qué aprendemos de esto? No debemos interpretar la indiferencia de hoy como prueba de que nadie responderá mañana. Las circunstancias de una persona pueden cambiar. Quizás alguien que inicialmente no mostró interés más adelante se haga preguntas que antes no tenía.\n\nPor ejemplo, un vecino puede rechazar amablemente nuestra visita. Respetamos su decisión y seguimos tratándolo con cortesía cuando lo encontramos. Si en el futuro desea conversar, recordará que respetamos su libertad y su tiempo. La esperanza de encontrar personas receptivas no justifica insistir cuando alguien no desea escuchar; nos ayuda a seguir siendo amables, pacientes y accesibles.\n\nAntes de salir al ministerio, podríamos preguntarnos si nuestra actitud demuestra que todavía esperamos encontrar personas que escuchen. Una pregunta sencilla, el interés genuino o una escucha atenta pueden abrir oportunidades. No controlamos las reacciones de los demás, pero sí podemos cuidar nuestra manera de tratarlos.\n\n[3. Ezequiel obedeció fielmente delante de la gente]\nLeamos Ezequiel 12:7. El profeta hizo lo que se le había pedido. Sacó sus pertenencias y abrió el agujero en la pared conforme a las instrucciones. Su obediencia no dependía de que quienes lo observaban aprobaran lo que hacía.\n\nA veces olvidamos que las personas se fijan en nuestra conducta, incluso cuando no estamos conversando con ellas. Pensemos en la impresión que podemos causar cuando respetamos una negativa, mostramos paciencia o tratamos con cariño a nuestros compañeros. Esos detalles podrían contribuir a una imagen positiva de quienes adoran a Jehová.\n\nPodemos reflexionar en la pregunta para meditar de la guía: ¿cómo nos beneficia saber que otros observan nuestra buena conducta? Nos anima a ser coherentes con el mensaje que llevamos, también fuera de las conversaciones de predicación.\n\nAl terminar una jornada en la que nadie quiso conversar, pensemos en el ejemplo de Ezequiel. Podemos sentir la satisfacción de haber hecho nuestra parte con amor y fidelidad, aunque todavía no veamos resultados.\n\n[Conclusión]\nRecordemos las tres enseñanzas: Jehová sabía que el pueblo era rebelde; seguía dejando abierta la posibilidad de que algunos escucharan; y Ezequiel obedeció fielmente delante de los demás. Cuando nos desanimemos, recordemos que Jehová conoce nuestro esfuerzo, que cada persona merece un trato respetuoso y que nuestra conducta también transmite un mensaje. Sigamos predicando con esperanza: tal vez alguien preste atención.",
-                  "ref": "Ezequiel 12:1-7; w22.11 párrs. 2-4; guía de actividades adjunta.",
-                  "kind": "Borrador de discurso · ensayar y ajustar duración"
+                  "body": "[Introducción]\n¿Alguna vez hemos preparado con cariño una conversación para el ministerio, pero cuando llegamos a la puerta nadie quiere escucharnos? Quizás volvemos a casa preguntándonos si nuestro esfuerzo valió la pena. Ezequiel recibió una asignación que nos ayuda a mantener una actitud positiva cuando la reacción de las personas no es la que esperamos.\n\n[1. Jehová sabía que Ezequiel predicaría a un pueblo rebelde]\nLeamos Ezequiel 12:1, 2. Jehová no le prometió que todos iban a escucharlo. Le explicó que vivía entre personas que tenían ojos y oídos, pero que no querían prestar atención. Saberlo le ayudaría a comprender que el rechazo no era necesariamente una señal de que estuviera cumpliendo mal su asignación.\n\nLa Atalaya de noviembre de 2022 destaca tres ayudas: Jehová lo había enviado, le daba fuerzas mediante su espíritu santo y Ezequiel se alimentaba de sus palabras. La referencia de los párrafos 3 y 4 pone el énfasis en quién lo había enviado. Recordar el apoyo que recibieron otros profetas, como Moisés e Isaías, le daba confianza. Además, Jehová le explicó en Ezequiel 3:7 que el rechazo del pueblo se dirigía realmente contra él. Eso permitía distinguir entre la reacción de las personas y la calidad de su servicio. Jehová conocía las dificultades de su profeta. Pensemos en la tranquilidad que puede darnos recordar que él también conoce las nuestras.\n\nImaginemos que alguien nos pide entregar un mensaje importante. Llegamos a la dirección correcta, tratamos con respeto a la persona y procuramos transmitir el mensaje con claridad. Si ella decide no recibirlo, eso no significa que el mensaje haya perdido su valor ni que hayamos incumplido nuestra responsabilidad.\n\nDesde luego, podemos seguir mejorando nuestra forma de conversar y enseñar. Pero no debemos medir nuestra fidelidad únicamente por la cantidad de personas que nos escuchan. Predicamos porque amamos a Jehová y al prójimo. Esa convicción puede sostenernos cuando encontramos indiferencia.\n\n[2. Jehová mantenía abierta la posibilidad de que algunos prestaran atención]\nLeamos Ezequiel 12:3-6. Jehová pidió a Ezequiel que preparara el equipaje de un desterrado y realizara acciones visibles delante de la gente. Fijémonos en la expresión del versículo 3: tal vez prestaran atención. Aunque conocía la actitud del pueblo, Jehová seguía ofreciéndole una oportunidad de escuchar.\n\n¿Qué aprendemos de esto? No debemos interpretar la indiferencia de hoy como prueba de que nadie responderá mañana. Las circunstancias de una persona pueden cambiar. Quizás alguien que inicialmente no mostró interés más adelante se haga preguntas que antes no tenía.\n\nPor ejemplo, un vecino puede rechazar amablemente nuestra visita. Respetamos su decisión y seguimos tratándolo con cortesía cuando lo encontramos. Si en el futuro desea conversar, recordará que respetamos su libertad y su tiempo. La esperanza de encontrar personas receptivas no justifica insistir cuando alguien no desea escuchar; nos ayuda a seguir siendo amables, pacientes y accesibles.\n\nNo confundamos esperanza con expectativas poco realistas. El mensaje de Ezequiel era urgente aunque muchos no quisieran escucharlo. Jehová continuó dando una oportunidad. Cuando nuestra actitud es positiva, el desánimo no nos lleva a decidir de antemano quién estará dispuesto a escucharnos.\n\nAntes de salir al ministerio, podríamos preguntarnos si nuestra actitud demuestra que todavía esperamos encontrar personas que escuchen. Una pregunta sencilla, el interés genuino o una escucha atenta pueden abrir oportunidades. No controlamos las reacciones de los demás, pero sí podemos cuidar nuestra manera de tratarlos.\n\n[3. Ezequiel obedeció fielmente delante de la gente]\nLeamos Ezequiel 12:7. El profeta hizo lo que se le había pedido. Sacó sus pertenencias y abrió el agujero en la pared conforme a las instrucciones. Su obediencia no dependía de que quienes lo observaban aprobaran lo que hacía.\n\nA veces olvidamos que las personas se fijan en nuestra conducta, incluso cuando no estamos conversando con ellas. Pensemos en la impresión que podemos causar cuando respetamos una negativa, mostramos paciencia o tratamos con cariño a nuestros compañeros. Esos detalles podrían contribuir a una imagen positiva de quienes adoran a Jehová.\n\nPodemos reflexionar en la pregunta para meditar de la guía: ¿cómo nos beneficia saber que otros observan nuestra buena conducta? Nos anima a ser coherentes con el mensaje que llevamos, también fuera de las conversaciones de predicación.\n\nAl terminar una jornada en la que nadie quiso conversar, pensemos en el ejemplo de Ezequiel. Podemos sentir la satisfacción de haber hecho nuestra parte con amor y fidelidad, aunque todavía no veamos resultados.\n\n[Conclusión]\nRecordemos las tres enseñanzas: Jehová sabía que el pueblo era rebelde; seguía dejando abierta la posibilidad de que algunos escucharan; y Ezequiel obedeció fielmente delante de los demás. Cuando nos desanimemos, recordemos que Jehová conoce nuestro esfuerzo, que cada persona merece un trato respetuoso y que nuestra conducta también transmite un mensaje. Sigamos predicando con esperanza: tal vez alguien preste atención.",
+                  "ref": "Ezequiel 12:1-7; w22.11 págs. 2-3 párrs. 2-4; rr pág. 63, nota; mwb27 enero págs. 2-3.",
+                  "kind": "Discurso desarrollado · 10 min asignados; ensayar con lecturas"
                 },
                 {
                   "id": "t2",
                   "title": "2 · Perla oficial · Ezequiel 12:24",
-                  "body": "La profecía se cumplió en tiempos modernos cuando los cristianos fieles empezaron a abandonar doctrinas y prácticas religiosas que no tenían fundamento bíblico, como la Trinidad y el uso de imágenes en la adoración. Esto formó parte de la restauración de la adoración pura.",
-                  "ref": "La adoración pura, pp. 100 párr. 15 y 105 párr. 27",
-                  "kind": "Comentario"
+                  "body": "A finales del siglo XIX y principios del XX, los cristianos fieles comenzaron a abandonar enseñanzas y prácticas de la religión falsa, como la Trinidad, la inmortalidad del alma y el infierno. También reconocieron que el uso de imágenes y de la cruz en la adoración era idolatría. Así se fue restaurando la adoración pura.",
+                  "ref": "Ezequiel 12:24; rr pág. 100 párr. 15 y pág. 105 párr. 27.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo se ha cumplido esta profecía en nuestros días?"
                 },
                 {
                   "id": "t3",
@@ -350,10 +391,11 @@
                 },
                 {
                   "id": "t5",
-                  "title": "3 · Lectura de la Biblia",
-                  "body": "Lee Ezequiel 12:17-28. Diferencia las palabras de Jehová de los proverbios populares mediante pausas y cambios naturales de entonación. Destaca la seguridad de las declaraciones finales sin dramatizar.",
-                  "ref": "Lección: consultar guía oficial.",
-                  "kind": "Sugerencias"
+                  "title": "3 · Lectura de la Biblia · 4 min",
+                  "body": "Ezequiel 12:17-28. Lección 11: hablar con entusiasmo. Antes de leer, medita en la importancia del mensaje. Distingue los proverbios que circulaban entre los israelitas de las declaraciones de Jehová. Usa pausas y cambios naturales de intensidad para destacar la seguridad del cumplimiento, sin exagerar ni dramatizar.",
+                  "ref": "th lección 11.",
+                  "kind": "Sugerencias",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102018451"
                 },
                 {
                   "id": "t6",
@@ -368,6 +410,15 @@
                   "body": "Aunque los desterrados estaban lejos de Jerusalén, Jehová podía seguir siendo un santuario para ellos. Esto me anima a mantener mi relación con él aun cuando las circunstancias limiten lo que puedo hacer en sentido espiritual.",
                   "ref": "Ezequiel 11:16.",
                   "kind": "Comentario"
+                },
+                {
+                  "id": "meditate",
+                  "title": "Para meditar · Imagen y buena conducta",
+                  "question": "Sabemos que la gente se fija en nuestra buena conducta. ¿Cómo nos ayuda esto a mantener una actitud positiva aunque no escuchen nuestro mensaje?",
+                  "body": "La descripción de la imagen muestra a un matrimonio que se prepara para predicar mientras una mujer los observa desde la otra acera. Aunque no lleguemos a conversar con alguien, nuestro respeto y buena conducta pueden contribuir a una impresión favorable. Eso nos anima a no medir nuestra labor solo por conversaciones logradas.",
+                  "ref": "Guía de actividades, punto 1; Ezequiel 12:7; rr pág. 63, nota.",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/202027001",
+                  "kind": "Comentario"
                 }
               ]
             },
@@ -378,23 +429,25 @@
                 {
                   "id": "m4",
                   "title": "4 · Hagamos revisitas · 3 min",
-                  "body": "Publicador: Buenos días. La última vez hablamos de la esperanza que ofrece la Biblia. ¿Le viene bien conversar un momento?\nPersona: Ahora estoy por salir.\nPublicador: Entiendo, no quiero retrasarlo. ¿Le parece si vuelvo otro día?\nPersona: Sí, el sábado estaré en casa.\nPublicador: Muchas gracias. Entonces el sábado, si le parece bien, podemos conversar sobre una promesa de la Biblia que nos ayuda a afrontar las preocupaciones.\n\nObjetivo: respetar el tiempo de la persona y dejar abierta una oportunidad para continuar. Ajustar el diálogo al tiempo y a la lección oficial.",
-                  "ref": "De casa en casa · Una obra de amor, apéndice A; punto 4 de la lección indicada",
+                  "body": "Publicador: Buenos días. Me alegra volver a encontrarlo. La vez anterior hablamos de lo que puede hacer Dios por las familias. ¿Tiene un momento?\nPersona: Sí, un momento.\nPublicador: Me gustó mucho una promesa de la Biblia. ¿Podemos leer Apocalipsis 21:4? [Lee el texto]. ¿Qué le parece esa promesa de que terminará el sufrimiento?\nPersona: Sería maravilloso. Pero disculpe, debo salir ahora.\nPublicador: Claro, entiendo. Muchas gracias por su tiempo. Que le vaya muy bien.\n\nObjetivo: enseñar una verdad bíblica y terminar la conversación con amabilidad cuando la persona indique que está ocupada. No insistir ni convertir el cierre en otra presentación. Ensayar las pausas y el tiempo.",
+                  "ref": "lmd lección 7, punto 4; apéndice A.",
                   "kind": "Ejemplo breve"
                 },
                 {
                   "id": "m5",
                   "title": "5 · Hagamos revisitas · 4 min",
-                  "body": "Publicador: Hola, qué gusto verlo nuevamente. La última vez me comentó que le preocupaba el sufrimiento que vemos en las noticias. ¿Ha seguido pensando en eso?\nPersona: Sí, parece que todo empeora.\nPublicador: Es comprensible. ¿Qué le gustaría que cambiara?\nPersona: Que las personas no tuvieran que sufrir tanto.\nPublicador: Hay una promesa que me da esperanza. ¿Puedo mostrarle Apocalipsis 21:4? [Leer el texto]. ¿Qué aspecto de esa promesa le llama la atención?\nPersona: Que no habría más dolor.\nPublicador: A mí también me anima mucho. Si otro día tiene un momento, podemos hablar de por qué podemos confiar en esa promesa.\n\nObjetivo: escuchar, adaptar la conversación a la persona y presentar una enseñanza bíblica pertinente.",
-                  "ref": "Predicación informal · Una obra de amor, apéndice A",
+                  "body": "Escenario: encuentro informal con alguien que anteriormente estaba ocupado.\nPublicador: Hola, qué gusto verlo. La vez pasada iba con prisa, así que no quise detenerlo. ¿Cómo ha estado?\nPersona: Bien, hoy estoy más tranquilo. Aunque las noticias me preocupan.\nPublicador: ¿Qué es lo que más le preocupa?\nPersona: El sufrimiento de tantas familias.\nPublicador: Es comprensible. Hay una promesa que me da esperanza. ¿Puedo mostrarle Apocalipsis 21:4? [Lee el texto]. ¿Qué le llama la atención?\nPersona: Que no habría más dolor.\nPublicador: A mí también. La Biblia ofrece esperanza de un futuro sin sufrimiento. Si otro día tiene un momento, podemos conversar sobre por qué es posible confiar en esa promesa.\n\nObjetivo: retomar la conversación con tacto, adaptarse a la persona y enseñar una verdad del apéndice A. Ensayar hasta ajustarse a los 4 minutos.",
+                  "ref": "lmd lección 8, punto 3; apéndice A.",
                   "kind": "Ejemplo preliminar"
                 },
                 {
                   "id": "m6",
                   "title": "6 · ¿Qué dirías? · 5 min",
-                  "body": "En una sala de espera, si alguien está leyendo noticias sobre la guerra, podría decir: «Es triste ver tantas noticias de conflictos. ¿Cree que algún día habrá paz de verdad?». Después de escuchar su respuesta, podría mostrar Salmo 46:9, que presenta la esperanza de que Dios ponga fin a las guerras.",
-                  "ref": "Una obra de amor, lección 1, punto 5",
-                  "kind": "Comentario de ejemplo"
+                  "body": "Primera pregunta: en la sala de espera, un hombre lee una noticia sobre la guerra. Podría decirle: «Es triste ver tantas noticias de conflictos. ¿Cree que algún día habrá paz de verdad?». Después escucharía su respuesta sin interrumpirlo.\nSegunda pregunta: si muestra interés, leería Salmo 46:9 para conversar sobre la promesa de que Dios pondrá fin a las guerras.\nAplicación de la lección: no dominar la conversación; dejar espacio para que la persona exprese su opinión.",
+                  "ref": "lmd lección 1, punto 5; Salmo 46:9.",
+                  "kind": "Comentario de ejemplo",
+                  "question": "Según lo que vemos en la imagen, ¿qué podrías decir para empezar una conversación? ¿Qué texto mostrarías?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102023301"
                 }
               ]
             },
@@ -418,51 +471,63 @@
                 {
                   "id": "e0",
                   "title": "8 · Material asignado · 30 min",
-                  "body": "Libro bíblico 26: Ezequiel, párrafos 1 a 6 y recuadro 26-A. El material adjunto corresponde al libro identificado como gwt, no a Seamos valientes al andar con Dios.",
-                  "ref": "Guía de actividades de enero y febrero de 2027",
-                  "kind": "Referencia"
+                  "body": "«Tu palabra es la verdad». La Biblia libro a libro (gwt), libro bíblico 26: Ezequiel, párrs. 1-6 y recuadro 26-A. Escritor: Ezequiel; lugar: Babilonia; completado alrededor del 591 a. e. c.; abarca del 613 al 591 a. e. c. aproximadamente.",
+                  "ref": "Guía de actividades y gwt libro 26.",
+                  "kind": "Referencia",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e1",
                   "title": "Párrafos 1 y 2 · El nombre de Jehová",
-                  "body": "Ezequiel destaca que Jehová hará que se reconozca quién es él y su derecho a gobernar. Su nombre y reputación son centrales en el mensaje del libro.",
-                  "ref": "Ezequiel 36:11",
-                  "kind": "Comentario"
+                  "body": "Ezequiel destaca la importancia de la reputación de Jehová y su soberanía. El libro usa repetidamente expresiones que anuncian que las personas reconocerán quién es Jehová. Sus juicios demuestran que cumple su palabra y sus bendiciones muestran que cumple sus promesas.",
+                  "ref": "Ezequiel 36:11, 22; 39:7; 6:9, 10; 28:26.",
+                  "kind": "Comentario",
+                  "question": "¿Qué nos enseña el libro de Ezequiel sobre el nombre de Jehová?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e2",
                   "title": "Párrafo 3 · El Mesías",
-                  "body": "La profecía anuncia que el trono de David no permanecería vacío para siempre: lo ocuparía quien tuviera el derecho legal, el Mesías.",
-                  "ref": "Ezequiel 21:27",
-                  "kind": "Comentario"
+                  "body": "Jehová anunció que el trono de David sería ocupado por quien tuviera el derecho legal y que establecería a un pastor para sus ovejas. Jesús, descendiente de David, cumple esas profecías.",
+                  "ref": "Ezequiel 21:27; 34:23, 24; Lucas 1:32, 33; Juan 10:11.",
+                  "kind": "Comentario",
+                  "question": "¿Qué dice el libro de Ezequiel sobre el Mesías prometido?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e3",
                   "title": "Párrafo 4 · Organización celestial",
                   "body": "La visión del carro celestial nos permite apreciar el carácter impresionante de la parte celestial de la organización de Jehová.",
                   "ref": "Ezequiel 1",
-                  "kind": "Comentario"
+                  "kind": "Comentario",
+                  "question": "¿Qué sabemos de la parte celestial de la organización de Jehová gracias a las visiones de Ezequiel?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e4",
                   "title": "Párrafo 5 · Cualidades de Jehová",
-                  "body": "Aunque su pueblo le dio motivos para estar indignado, Jehová mostró bondad y misericordia. Su ejemplo nos ayuda a no perder de vista esas cualidades al pensar en sus juicios.",
-                  "ref": "Libro bíblico 26, párr. 5",
-                  "kind": "Comentario"
+                  "body": "Jehová fue bondadoso y misericordioso: advirtió a los judíos, ofreció perdón a los arrepentidos, cuidó a los desterrados y prometió restaurarlos. Esto nos ayuda a apreciar que su justicia no excluye la misericordia.",
+                  "ref": "Ezequiel 3:17; 33:14-16; 25:6, 7; 36:37, 38.",
+                  "kind": "Comentario",
+                  "question": "¿Qué nos enseña el libro de Ezequiel sobre Jehová?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e5",
                   "title": "Párrafo 6 · Lecciones",
-                  "body": "Cada persona responde por sus decisiones ante Jehová. Esto me anima a examinar mis propias acciones y no atribuir siempre mis errores a las circunstancias o a otras personas.",
-                  "ref": "Ezequiel 18:30",
-                  "kind": "Comentario"
+                  "body": "Aprendemos que cada uno responde por sus actos; que nuestra conducta tiene efecto en Jehová y en su nombre; y que nuestra vida depende de respetar su reputación y darle adoración pura.",
+                  "ref": "Ezequiel 18:30; 6:9; 20:39; 18:5-9. Nota: Deuteronomio 24:16; 30:19.",
+                  "kind": "Comentario",
+                  "question": "¿Qué lecciones importantes encontramos en el libro de Ezequiel?",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e6",
                   "title": "Recuadro 26-A · Conexiones",
-                  "body": "El recuadro conecta las profecías de Ezequiel con otros libros bíblicos, como 2 Reyes y Esdras. Nos ayuda a ver la relación entre las advertencias, el destierro y el regreso de los judíos.",
-                  "ref": "Recuadro 26-A",
-                  "kind": "Comentario adicional"
+                  "body": "El recuadro relaciona nueve pasajes: Eze. 4:1-3 con 2 Rey. 25:1 (cerco); 4:16 con 2 Rey. 25:3 (hambre); 5:10 con Lam. 4:10; 17:16 con Jer. 52:11 (Sedequías); 20:34, 41 con 2 Cor. 6:17 (reunir a su pueblo); 23:2-11 con Jer. 3:6-8; 36:8-11 con Esd. 1:1-4 (regreso); 36:20 con Rom. 2:24; 37:27 con 2 Cor. 6:16 y Apoc. 7:15; 21:3 (Dios reside con su pueblo). Estas conexiones ayudan a ver la continuidad del mensaje bíblico.",
+                  "ref": "gwt libro 26, recuadro 26-A.",
+                  "kind": "Comentario adicional",
+                  "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102026526"
                 },
                 {
                   "id": "e7",
@@ -488,8 +553,9 @@
             }
           ],
           "subtitle": "Ezequiel 11 y 12",
-          "revision": 1,
-          "overview": "Ezequiel 11 y 12 · La fidelidad en nuestra asignación no depende de la reacción inmediata de quienes escuchan."
+          "revision": 2,
+          "overview": "Ezequiel 11 y 12 · Canciones 83, 2 y 164. Introducción 1 min; Tesoros 10 + 10 + 4 min; Maestros 3 + 4 + 5 min; Vida cristiana 15 min; Estudio bíblico 30 min; conclusión 3 min.",
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/202027001"
         }
       }
     },
