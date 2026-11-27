@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.6
+# Mi Estudio v0.4.7
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -21,3 +21,5 @@ Cada pregunta tiene un encabezado alternado azul/lila según su posición origin
 Multimedia: songs[].placement admite opening, section:ID o closing; songs[].mediaPage apunta a una página oficial con el reproductor de origen. Secciones e ítems pueden contener media: [{title,url}] con enlaces oficiales, o meeting.media con placement opening, section:ID, item:SECCION:ITEM o closing. Reproductor local temporal HTML5 mediante archivos elegidos por el usuario; sin subir, almacenar ni obtener automáticamente archivos de JW.ORG. Al cerrar el desplegable se pausa; al redibujar la vista se libera la URL temporal. El navegador determina los formatos compatibles.
 
 Actualización multimedia: audioUrl y videoUrl permiten cargar MP3/MP4 desde enlaces públicos oficiales verificados mediante una solicitud del usuario y reproducirlos localmente con URL temporal. No se alojan archivos ni se usa proxy; si CORS/red impide la carga, se ofrece JW.ORG o archivo local. La sección Tesoros conserva su orden oficial y todos sus IDs.
+
+Actualización de la aplicación: botón ↻ en la cabecera o Biblioteca > Actualizar aplicación. Consulta version.json directamente en red, solicita actualización del service worker y recarga. No modifica la clave de datos personales. Mantener APP_VERSION, version.json, caché del service worker, etiqueta del pie de página e historial sincronizados en todas las publicaciones futuras. No cambiar el formato ni borrar datos locales. Las ediciones no guardadas impiden la recarga.

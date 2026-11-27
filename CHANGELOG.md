@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.7 — 27-11-2026 · Botón de actualización de la app
+
+- Botón de actualización en la barra superior y en Biblioteca, con consulta de la versión publicada en version.json.
+- Actualización del service worker y recarga de la interfaz; verificación en línea y aviso si no se puede actualizar.
+- Conservación de comentarios, progreso, plegado, tema y reunión abierta. La actualización se bloquea durante una edición sin guardar.
+- Sin cambios en el contenido, los reproductores ni la ubicación de los controles existentes.
+
 ## 0.4.6 — 27-11-2026 · Orden de perlas y reproductor integrado
 
 - Orden oficial de Tesoros: discurso y meditación, perla oficial, perlas adicionales en orden bíblico y lectura al final.
