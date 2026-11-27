@@ -1,0 +1,20 @@
+# Historial de versiones — Mi Estudio
+
+## 0.3 — 27-11-2026 · Color y biblioteca de estudio
+
+- Acentos de color por reunión y sección, tarjetas con fondos suaves y transiciones discretas.
+- Historial de versiones accesible desde Biblioteca y guardado en CHANGELOG.md.
+- Ampliación del piloto del 4 al 10 de enero: preguntas de estudio, recuadros, borrador de discurso, perlas y ejemplos.
+- Se mantienen los IDs existentes y la actualización por revisión. El piloto continúa parcial; faltan verificación de preguntas exactas, referencias, imágenes y duración.
+
+## 0.2 — 27-11-2026 · Edición de lectura
+
+- Navegación mensual, semana actual, buscador, filtro de pendientes y copiado de comentarios.
+- Actualización automática y manual desde biblioteca.json, sin borrar las notas ni el progreso.
+- Caché de biblioteca y mejoras de lectura.
+
+## 0.1 — 27-11-2026 · Versión piloto
+
+- Creación de la aplicación, calendario de 21 semanas y dos reuniones piloto parciales.
+- Copiado, edición, progreso, temas, importación JSON, respaldo, impresión y base PWA.
+- Publicación inicial en GitHub Pages.

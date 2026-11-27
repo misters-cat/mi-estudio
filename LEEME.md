@@ -1,10 +1,9 @@
-# Mi Estudio v0.2
+# Mi Estudio v0.3
 
-Interfaz personal inspirada en la organización semanal de WOL. No es una aplicación oficial.
+Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
-- Navegación por meses; búsqueda y filtro de pendientes; copiado individual o de los comentarios visibles.
-- Se conserva la clave de almacenamiento y los IDs de v0.1.
-- Biblioteca: actualización automática y manual desde biblioteca.json. Una reunión se actualiza si mejora su estado o aumenta su revision numérica sin degradar su estado. Conservar IDs para proteger notas y progreso.
-- PWA: caché de biblioteca y archivos básicos tras una visita conectada.
-- 21 semanas indexadas, dos reuniones piloto parciales. No representan preparación completa.
-- Respaldos JSON sin cifrar. No publicar notas privadas ni publicaciones originales.
+Consulta CHANGELOG.md o Biblioteca > Historial de versiones para revisar los cambios.
+
+La biblioteca se actualiza automáticamente o desde Buscar actualizaciones. Aumentar revision en reuniones corregidas y conservar IDs. No publicar notas privadas ni publicaciones originales. Respaldos JSON sin cifrar.
+
+21 semanas indexadas. Semana del 4 al 10 de enero de 2027: preparación piloto ampliada, pendiente de verificación de preguntas oficiales, referencias, imágenes y duración de asignaciones. No marcar como lista hasta completar la revisión.
