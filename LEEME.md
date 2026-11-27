@@ -1,0 +1,6 @@
+# Mi Estudio v0.1 — piloto privado
+Abre index.html en el navegador para probar la navegación sin servidor. Para instalar la PWA y utilizar el service worker, sirve la carpeta por HTTPS o localhost (por ejemplo, `python -m http.server 8000` y abre http://localhost:8000). El repositorio está en GitHub; activar GitHub Pages desde Settings > Pages.
+
+La biblioteca contiene 21 semanas, con comentarios piloto parciales para el 4–10 enero 2027. No se presenta como preparación íntegra ni revisada. El calendario está basado en los adjuntos. Las semanas pendientes no contienen respuestas inventadas. Los datos editados se guardan localmente; usa respaldos antes de cambiar de navegador, dispositivo o dirección del sitio. El respaldo JSON no está cifrado.
+
+Importaciones: JSON con `version: 1` y `weeks`, cada semana con id ISO (lunes), label y meetings (vmc, at), cada reunión con title, source, status (pilot/pending/ready/special), sections; cada sección tiene id, title, items (id, title, body, ref, kind). Mantener identificadores estables para conservar notas. El archivo biblioteca.json es una referencia y se puede importar desde la app. El contenido inicial está integrado en index.html para permitir abrirlo localmente. No requiere API de IA.
