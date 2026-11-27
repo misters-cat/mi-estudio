@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.7 — 27-11-2026 · Párrafo original en la lectura
+
+- En cada pregunta principal de La Atalaya, el párrafo literal guardado aparece debajo de la pregunta y antes del comentario sugerido, sin desplegar Consultar referencias.
+- En preguntas del EBC con una referencia literal identificada también se muestra el texto base en línea. Los textos ausentes se indican expresamente en La Atalaya; se conserva el enlace oficial.
+- Referencias complementarias y multimedia quedan después del comentario cuando existe texto base. Copiar y Editar mantienen su función; no se modifican comentarios, progreso, biblioteca ni paquete cifrado.
+
 ## 0.5.6 — 27-11-2026 · Primera preparación de Vida y Ministerio hasta abril
 
 - Incorporadas las 18 semanas pendientes de Vida y Ministerio y un apartado especial de la Conmemoración.

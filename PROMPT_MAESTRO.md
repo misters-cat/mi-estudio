@@ -360,3 +360,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 
 ## Anexo v0.5.2 · activación privada
 - Preparar paquetes privados autenticados AES-256-GCM con claves aleatorias independientes. No publicar claves ni textos originales en claro. La activación descifra localmente y conserva referencias previamente guardadas. Verificar coincidencias por ID antes de distribuir. Nunca afirmar que se modificó el almacenamiento del iPhone hasta que el usuario active el paquete.
+
+
+## Anexo v0.5.7 · lectura integral
+- El texto original es información base del estudio, no una referencia complementaria. Mostrar en cada grupo de preguntas: número, pregunta oficial, párrafo(s) literal(es) de la publicación suministrada y comentario sugerido, con Copiar/Editar. Las notas y referencias complementarias van después. En EBC, mostrar el texto asignado exacto si se ha identificado y vinculado a la pregunta. No mostrar una paráfrasis como texto original ni inventar una pregunta oficial. Cuando falte texto o la pregunta esté en redacción propia, indicarlo. Conservar separación entre contenido original, respuesta sugerida y edición personal. Mantener el acceso de uso personal a las transcripciones sin distribuirlas en claro en GitHub público.
