@@ -1,4 +1,4 @@
-# Mi Estudio v0.5.0
+# Mi Estudio v0.5.1
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -39,3 +39,5 @@ Las referencias de cada ítem admiten resources[].summary, síntesis contextual 
 Las referencias originales se conservan privadamente en state.exactRefs. Importar desde Biblioteca > Importar referencias originales con formato mi-estudio-exact-refs-v1 y entries: [{week,meeting,section,item,label,text,source}]. La importación no sustituye referencias locales ya guardadas. Copiar referencia usa el texto literal almacenado; se incluye en el respaldo personal. No subir transcripciones de publicaciones a GitHub. Si falta texto exacto, indicarlo y ofrecer el enlace oficial.
 
 Contenido: La Atalaya del 7–13 de diciembre de 2026 preparada a partir de w_S_202610_02.rtf y WOL 2026601. Referencias literales privadas postergadas; no se incorporan transcripciones a GitHub.
+
+Diciembre: los tres artículos restantes tienen comentarios y materiales de apoyo; estado pilot hasta validar medios y completar revisión. Las transcripciones originales se mantienen en un JSON privado.

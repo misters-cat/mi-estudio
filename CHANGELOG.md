@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.1 — 27-11-2026 · Atalayas restantes de diciembre
+
+- Preparación de los artículos del 14–20, 21–27 y 28 de diciembre–3 de enero, con comentarios por grupo de párrafos, textos LEA, imágenes oficiales, recuadros, repaso y orientación para el conductor.
+- Canciones en sus posiciones oficiales con enlaces a JW.ORG; reproducción directa MP3/MP4 de estas seis canciones aún no verificada. Las tres reuniones quedan en revisión hasta completar los medios y controles finales.
+- Los párrafos literales procedentes de los RTF se distribuyen como importación privada. No se suben a GitHub. Se mantienen la estructura, IDs y datos personales.
+
 ## 0.5.0 — 27-11-2026 · Primera reunión de diciembre preparada
 
 - La Atalaya del 7 al 13 de diciembre de 2026: 16 comentarios principales que abarcan 19 párrafos, cuatro textos LEA, tres ilustraciones, tres preguntas de repaso y orientación al conductor.
