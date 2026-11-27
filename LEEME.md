@@ -1,6 +1,10 @@
-# Mi Estudio v0.1 — piloto privado
-Abre index.html en el navegador para probar la navegación sin servidor. Para instalar la PWA y utilizar el service worker, sirve la carpeta por HTTPS o localhost (por ejemplo, `python -m http.server 8000` y abre http://localhost:8000). El repositorio está en GitHub; activar GitHub Pages desde Settings > Pages.
+# Mi Estudio v0.2
 
-La biblioteca contiene 21 semanas, con comentarios piloto parciales para el 4–10 enero 2027. No se presenta como preparación íntegra ni revisada. El calendario está basado en los adjuntos. Las semanas pendientes no contienen respuestas inventadas. Los datos editados se guardan localmente; usa respaldos antes de cambiar de navegador, dispositivo o dirección del sitio. El respaldo JSON no está cifrado.
+Interfaz personal inspirada en la organización semanal de WOL. No es una aplicación oficial.
 
-Importaciones: JSON con `version: 1` y `weeks`, cada semana con id ISO (lunes), label y meetings (vmc, at), cada reunión con title, source, status (pilot/pending/ready/special), sections; cada sección tiene id, title, items (id, title, body, ref, kind). Mantener identificadores estables para conservar notas. El archivo biblioteca.json es una referencia y se puede importar desde la app. El contenido inicial está integrado en index.html para permitir abrirlo localmente. No requiere API de IA.
+- Navegación por meses; búsqueda y filtro de pendientes; copiado individual o de los comentarios visibles.
+- Se conserva la clave de almacenamiento y los IDs de v0.1.
+- Biblioteca: actualización automática y manual desde biblioteca.json. Una reunión se actualiza si mejora su estado o aumenta su revision numérica sin degradar su estado. Conservar IDs para proteger notas y progreso.
+- PWA: caché de biblioteca y archivos básicos tras una visita conectada.
+- 21 semanas indexadas, dos reuniones piloto parciales. No representan preparación completa.
+- Respaldos JSON sin cifrar. No publicar notas privadas ni publicaciones originales.
