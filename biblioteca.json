@@ -8,8 +8,611 @@
         "at": {
           "title": "Razones y sugerencias para demostrar agradecimiento",
           "source": "w_S_202610_02.rtf",
-          "status": "pending",
-          "sections": []
+          "status": "ready",
+          "sections": [
+            {
+              "id": "main",
+              "title": "Comentarios principales",
+              "items": [
+                {
+                  "id": "p1",
+                  "title": "Párrafo 1 · El caso de John",
+                  "body": "Nos enseña que la felicidad no depende únicamente de nuestra salud o de que todo vaya bien. Aunque John necesitaba mucha ayuda, se concentraba en la bondad que recibía y daba gracias a Jehová por cada persona. Su ejemplo me anima a reconocer los pequeños gestos de cariño incluso cuando estoy pasando por dificultades.",
+                  "ref": "Párrafo 1; nota: el nombre se cambió.",
+                  "kind": "Comentario",
+                  "question": "¿Qué nos enseña el caso de John? (Mira también las imágenes).",
+                  "resources": [
+                    {
+                      "label": "Experiencia de John · visita y oración",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/588",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 1."
+                },
+                {
+                  "id": "p2",
+                  "title": "Párrafo 2 · Una actitud común",
+                  "body": "Muchas personas son poco agradecidas, tal como se predijo en 2 Timoteo 3:1, 2. Algunas simplemente olvidan agradecer; otras consideran que tienen derecho a recibir la ayuda de los demás. La diferencia está en no dar por sentado lo que otros hacen por nosotros.",
+                  "ref": "2 Timoteo 3:1, 2.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo son muchas personas hoy en día?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 2."
+                },
+                {
+                  "id": "p3",
+                  "title": "Párrafo 3 · El objetivo del artículo",
+                  "body": "Veremos las razones para ser agradecidos, cómo alimentar ese sentimiento y de qué maneras expresarlo. Colosenses 3:15 nos recuerda que no basta con sentir gratitud en el corazón: debemos hacer que los demás y, sobre todo, Jehová, puedan percibirla.",
+                  "ref": "Colosenses 3:15.",
+                  "kind": "Comentario",
+                  "question": "¿Qué veremos en este artículo?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 3."
+                },
+                {
+                  "id": "p4",
+                  "title": "Párrafo 4 · Los efectos de la ingratitud",
+                  "body": "Porque podemos acostumbrarnos a mirar únicamente lo que nos falta o nos molesta. Aunque no siempre podamos cambiar una situación difícil, sí podemos decidir en qué concentramos nuestra atención. Reconocer también lo bueno evita que una dificultad nos robe toda la alegría del día.",
+                  "ref": "Proverbios 15:15.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué nos hace daño tener una actitud desagradecida?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 4."
+                },
+                {
+                  "id": "p5",
+                  "title": "Párrafo 5 · Los beneficios de la gratitud",
+                  "body": "La gratitud nos ayuda a disfrutar lo que ya tenemos. Proverbios 15:15 compara la alegría interior con un banquete que no termina. Eso no significa que desaparezcan los problemas, sino que aprendemos a valorar las bendiciones que siguen presentes en medio de ellos.",
+                  "ref": "Proverbios 15:15.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué nos beneficia tener una actitud agradecida?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 5."
+                },
+                {
+                  "id": "p6",
+                  "title": "Párrafo 6 · Gratitud y paz",
+                  "body": "Cuando agradecemos en nuestras oraciones, recordamos ocasiones en las que Jehová ya nos ha sostenido. Eso fortalece nuestra confianza frente a lo que todavía no sabemos cómo resolver. Además, podemos pedirle ayuda con la seguridad de que su paz nos permitirá afrontar la situación con mayor serenidad.",
+                  "ref": "Filipenses 4:6, 7; Mateo 6:25-34.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué decimos que dar gracias nos ayuda a no angustiarnos? (Filipenses 4:6, 7).",
+                  "resources": [
+                    {
+                      "label": "LEA: Filipenses 4:6, 7",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/50/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 6."
+                },
+                {
+                  "id": "p7",
+                  "title": "Párrafo 7 · Nuestra relación con Jehová",
+                  "body": "Porque la gratitud nos lleva a pensar en la persona que está detrás de cada regalo. El rescate y nuestra esperanza son muestras de cariño que no hemos ganado por nuestros méritos. Cuanto más reconocemos esa generosidad, más apreciamos a Jehová como nuestro Padre.",
+                  "ref": "Santiago 1:17; Romanos 3:24; Efesios 2:8.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué nos acerca a Jehová tener una actitud agradecida? (Santiago 1:17).",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:17",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 7."
+                },
+                {
+                  "id": "p8",
+                  "title": "Párrafo 8 · Recordar el pasado",
+                  "body": "Al recordar una prueba que logramos superar, podemos identificar cómo Jehová nos dio fuerzas que no creíamos tener. Eso nos ayuda a no atribuirnos todo el mérito y a valorar su apoyo. Mirar atrás de esa manera alimenta nuestro agradecimiento y nuestra confianza para el presente.",
+                  "ref": "2 Corintios 4:7; Salmo 103:2; nota de estudio.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo nos beneficia meditar en lo que Jehová ha hecho por nosotros? (2 Corintios 4:7).",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 4:7 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 8."
+                },
+                {
+                  "id": "p910",
+                  "title": "Párrafos 9 y 10 · Reconocer las bendiciones diarias",
+                  "body": "Podemos agradecerle las bendiciones espirituales, como una oración escuchada o un texto que nos da consuelo, y las físicas, como una comida o el cariño de un amigo. Me gusta la sugerencia de dedicar un momento del día a recordar algo concreto; así no dejamos que lo cotidiano pase inadvertido.",
+                  "ref": "1 Tesalonicenses 5:18; Salmo 92:1, 2; Hechos 17:25.",
+                  "kind": "Comentario",
+                  "question": "¿Qué cosas buenas te da Jehová cada día? (Mira también la imagen).",
+                  "resources": [
+                    {
+                      "label": "Una hermana recuerda sus bendiciones",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/590",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 9 y 10."
+                },
+                {
+                  "id": "p1112",
+                  "title": "Párrafos 11 y 12 · La familia espiritual",
+                  "body": "Disfrutamos de hermanos que pueden comprendernos, animarnos y acompañarnos cuando sufrimos. La experiencia de la hermana que recibió consuelo mientras cantaba muestra que un gesto sencillo puede significar muchísimo. Podemos valorar esos detalles y buscar oportunidades para devolver ese cariño.",
+                  "ref": "Salmo 133:1; Proverbios 18:24; 12:25.",
+                  "kind": "Comentario",
+                  "question": "¿De qué disfrutamos por ser parte de la familia de Jehová?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 11 y 12."
+                },
+                {
+                  "id": "p13",
+                  "title": "Párrafo 13 · Palabras y acciones",
+                  "body": "Colosenses 3:15 y 17 relacionan el agradecimiento con lo que decimos y hacemos. Por eso, además de darle las gracias a Jehová en oración, podemos demostrarle con nuestra conducta cuánto apreciamos sus regalos y expresar gratitud a las personas que nos ayudan.",
+                  "ref": "Colosenses 3:15, 17.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo podemos expresar nuestra gratitud?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 13."
+                },
+                {
+                  "id": "p14",
+                  "title": "Párrafo 14 · Dar las gracias",
+                  "body": "Podemos agradecer de inmediato un gesto amable o dedicar tiempo a escribir un mensaje personal. Por ejemplo, después de una visita de pastoreo podemos agradecer a los ancianos por su ayuda y también reconocer el apoyo de sus esposas. Lo importante es que nuestro agradecimiento sea sincero y específico.",
+                  "ref": "1 Tesalonicenses 5:12, 13.",
+                  "kind": "Comentario",
+                  "question": "¿Cuáles son algunas maneras de expresar nuestro agradecimiento con palabras? (Mira también las imágenes).",
+                  "resources": [
+                    {
+                      "label": "Gratitud por una visita de pastoreo",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/592",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 14."
+                },
+                {
+                  "id": "p15",
+                  "title": "Párrafo 15 · Oraciones de agradecimiento",
+                  "body": "Podemos incluir en nuestras oraciones motivos concretos para darle las gracias a Jehová. A veces estamos tan concentrados en pedir ayuda que olvidamos reconocer lo que ya recibimos. Antes de orar, pensar en una bendición del día puede ayudarnos a expresar sentimientos más profundos.",
+                  "ref": "Efesios 6:18; Salmo 95:2.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo podemos expresarle nuestra gratitud a Jehová con palabras?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 15."
+                },
+                {
+                  "id": "p16",
+                  "title": "Párrafo 16 · Demostrar gratitud con hechos",
+                  "body": "Porque nuestros actos hacen que la otra persona se sienta apreciada. Si alguien nos ha ayudado, podemos buscar una forma de corresponder con bondad, sin esperar nada a cambio. Así disfrutamos de la alegría de dar y fortalecemos la amistad que tenemos con esa persona.",
+                  "ref": "Hechos 20:35.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué debemos expresar nuestra gratitud con acciones?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 16."
+                },
+                {
+                  "id": "p1718",
+                  "title": "Párrafos 17 y 18 · Una vida de servicio",
+                  "body": "Podemos dedicarle lo mejor de nuestro tiempo, nuestras energías y nuestros recursos. La idea de un sacrificio vivo abarca toda nuestra vida, no solamente un momento especial. Leer la Biblia, predicar, participar en las reuniones y apoyar la obra del Reino son maneras de demostrarle que valoramos todo lo que ha hecho por nosotros.",
+                  "ref": "Romanos 12:1 y nota de estudio; Colosenses 3:23, 24.",
+                  "kind": "Comentario",
+                  "question": "¿Cómo podemos expresarle nuestra gratitud a Jehová con acciones? (Romanos 12:1).",
+                  "resources": [
+                    {
+                      "label": "LEA: Romanos 12:1 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/45/12",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafos 17 y 18."
+                },
+                {
+                  "id": "p19",
+                  "title": "Párrafo 19 · Seguir siendo agradecidos",
+                  "body": "Porque la gratitud nos ayuda a disfrutar de mayor alegría y paz, y especialmente a sentirnos más cerca de Jehová. Queremos cultivar la costumbre de reconocer sus regalos y demostrar nuestro aprecio por medio de palabras y acciones. Así fortalecemos una relación que valoramos tanto.",
+                  "ref": "Salmo 106:1; Hebreos 11:6.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué queremos seguir demostrando nuestro agradecimiento?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ],
+                  "assignment": "Estudio de La Atalaya · Párrafo 19."
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": "Textos LEA e investigación",
+              "items": [
+                {
+                  "id": "r6",
+                  "title": "Filipenses 4:6, 7",
+                  "body": "Pablo reúne las peticiones con el agradecimiento. Esto me enseña a no esperar a que el problema esté resuelto para agradecer. Puedo pedir ayuda y, en esa misma oración, recordar por qué confío en Jehová. La paz que él concede no depende de tener resueltas todas nuestras dificultades.",
+                  "ref": "Párrafo 6 · idea clave: pedir ayuda y agradecer.",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Filipenses 4:6, 7",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/50/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r7",
+                  "title": "Santiago 1:17",
+                  "body": "La comparación con las luces del cielo destaca que Jehová no cambia como lo hacen las sombras. Puedo tener la certeza de que su generosidad no es un sentimiento pasajero. Al reconocer que él es la fuente de tantos bienes, mi agradecimiento se convierte en confianza.",
+                  "ref": "Párrafo 7 · idea clave: la constancia del Dador.",
+                  "kind": "Comentario adicional",
+                  "resources": [
+                    {
+                      "label": "LEA: Santiago 1:17",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r8",
+                  "title": "2 Corintios 4:7 · Nota de estudio",
+                  "body": "La nota explica que hyperbolḗ expresa un poder extraordinario. La vasija de barro representa nuestra fragilidad; no necesitamos aparentar que somos fuertes por nosotros mismos. Si logramos mantenernos fieles durante una prueba, podemos reconocer con humildad la ayuda de Jehová.",
+                  "ref": "Párrafo 8 · nota «el poder que va más allá de lo normal».",
+                  "kind": "Investigación",
+                  "resources": [
+                    {
+                      "label": "LEA: 2 Corintios 4:7 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "r17",
+                  "title": "Romanos 12:1 · Nota de estudio",
+                  "body": "La nota distingue un animal sacrificado una sola vez del cristiano que se ofrece de continuo. Jehová merece no solo unas horas de nuestro tiempo, sino que nuestras decisiones diarias reflejen nuestra dedicación. Eso incluye cuidar que nuestra conducta sea limpia.",
+                  "ref": "Párrafos 17 y 18 · nota «ofrezcan sus cuerpos».",
+                  "kind": "Investigación",
+                  "resources": [
+                    {
+                      "label": "LEA: Romanos 12:1 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/45/12",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "visual",
+              "title": "Imágenes y notas",
+              "items": [
+                {
+                  "id": "v1",
+                  "title": "Imagen · Párrafo 1",
+                  "body": "La primera escena muestra a un matrimonio que visita a un hermano mayor; la segunda lo presenta orando junto a su cama con la ayuda de un cuidador. Su libreta nos recuerda que podemos llevar a la oración nombres concretos de quienes nos hacen bien. La nota del artículo aclara que John es un nombre cambiado.",
+                  "ref": "Párrafo 1 · descripción y nota al pie.",
+                  "kind": "Análisis de ilustración",
+                  "resources": [
+                    {
+                      "label": "Experiencia de John · visita y oración",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/588",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v910",
+                  "title": "Imagen · Párrafos 9 y 10",
+                  "body": "En un día gris, una hermana que lee la Biblia se detiene a mirar una fotografía de sus amigas. No necesita que cambie el clima para encontrar algo que agradecer. Nosotros también podemos detenernos a identificar una bendición espiritual y una muestra de cariño que hayamos recibido ese día.",
+                  "ref": "Párrafos 9 y 10 · descripción y leyenda.",
+                  "kind": "Análisis de ilustración",
+                  "resources": [
+                    {
+                      "label": "Una hermana recuerda sus bendiciones",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/590",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "v14",
+                  "title": "Imagen · Párrafo 14",
+                  "body": "La hermana recibe una visita de dos hermanos y después entrega galletas y una tarjeta a la esposa de uno de ellos. El segundo gesto reconoce una contribución menos visible. Podemos preguntarnos quién más hizo posible la ayuda que recibimos y agradecerle también.",
+                  "ref": "Párrafo 14 · descripción y leyenda.",
+                  "kind": "Análisis de ilustración",
+                  "resources": [
+                    {
+                      "label": "Gratitud por una visita de pastoreo",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/592",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "review",
+              "title": "Repaso",
+              "items": [
+                {
+                  "id": "rep1",
+                  "title": "Razones para ser agradecidos",
+                  "body": "Nos permite mirar más allá de las dificultades, disfrutar las bendiciones presentes, afrontar las preocupaciones con confianza y acercarnos a Jehová al reconocer su generosidad.",
+                  "ref": "Basada en los párrs. 4-7.",
+                  "kind": "Comentario",
+                  "question": "¿Por qué debemos ser agradecidos?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep2",
+                  "title": "Cultivar agradecimiento",
+                  "body": "Podemos recordar cómo Jehová nos sostuvo en pruebas anteriores, repasar diariamente las bendiciones espirituales y físicas y apreciar los actos de bondad de nuestra familia espiritual.",
+                  "ref": "Basada en los párrs. 8-12.",
+                  "kind": "Comentario",
+                  "question": "¿Qué nos ayudará a cultivar un profundo agradecimiento?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "rep3",
+                  "title": "Demostrar agradecimiento",
+                  "body": "Agradeciendo a otros con palabras y gestos concretos, expresando a Jehová nuestra gratitud en oración y dedicándole nuestras energías, tiempo y recursos.",
+                  "ref": "Basada en los párrs. 13-18.",
+                  "kind": "Comentario",
+                  "question": "¿De qué maneras podemos demostrar nuestro agradecimiento?",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leader",
+              "title": "Para el conductor",
+              "items": [
+                {
+                  "id": "l1",
+                  "title": "Objetivo e hilo argumental",
+                  "body": "Ayudar a cada estudiante a convertir el agradecimiento en una costumbre visible. Introducción (1-3): experiencia y objetivo. Beneficios (4-7): alegría, paz y cercanía a Jehová. Cultivo (8-12): recordar el pasado, valorar el presente y la familia espiritual. Expresión (13-18): palabras, acciones y servicio. Conclusión (19): perseverar. Resaltar que la gratitud no supone negar el sufrimiento.",
+                  "ref": "Párrafos 1-19.",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l2",
+                  "title": "Párrafos clave y textos LEA",
+                  "body": "Analizar con agilidad los párrs. 2, 3, 5 y 13; reservar atención especial a los párrs. 6, 8, 9-12 y 17-18. En Filipenses 4:6, 7, destacar la unión de peticiones y gratitud; en Santiago 1:17, la constancia de Jehová. Relacionar 2 Corintios 4:7 con la nota sobre el poder extraordinario y Romanos 12:1 con la dedicación continua. No presentar la gratitud como garantía de que no habrá ansiedad.",
+                  "ref": "Párrafos 6-8, 17-18.",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "LEA: Filipenses 4:6, 7",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/50/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "LEA: Santiago 1:17",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/59/1",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "LEA: 2 Corintios 4:7 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/47/4",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "LEA: Romanos 12:1 y nota de estudio",
+                      "url": "https://wol.jw.org/es/wol/b/r4/lp-s/nwtsty/45/12",
+                      "kind": "bible"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                },
+                {
+                  "id": "l3",
+                  "title": "Ilustraciones y preguntas auxiliares",
+                  "body": "Párr. 1: ¿Qué hacía John al terminar el día con los nombres que había anotado? Párrs. 9-10: ¿Qué bendición espiritual y qué bendición física podemos reconocer hoy? Párr. 14: ¿Qué contribuciones pueden pasar inadvertidas cuando alguien nos ayuda? Utilizarlas solo si favorecen la comprensión; no sustituir las preguntas oficiales. Concluir animando a elegir una acción concreta de agradecimiento esta semana.",
+                  "ref": "Párrafos 1, 9-10 y 14.",
+                  "kind": "Conducción",
+                  "resources": [
+                    {
+                      "label": "Experiencia de John · visita y oración",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/588",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "Una hermana recuerda sus bendiciones",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/590",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "Gratitud por una visita de pastoreo",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/w26/2026/592",
+                      "kind": "image"
+                    },
+                    {
+                      "label": "La Atalaya · octubre 2026, págs. 6–11",
+                      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+                      "kind": "ref"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "revision": 1,
+          "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
+          "subtitle": "Colosenses 3:15 · Cultivar y demostrar agradecimiento",
+          "overview": "Tema: desarrollar y expresar gratitud. Introducción (1-3); razones (4-7); cómo cultivarla (8-12); cómo expresarla (13-18); conclusión (19). Las referencias literales privadas quedan para la etapa postergada.",
+          "songs": [
+            {
+              "position": "Inicio",
+              "number": 46,
+              "title": "Gracias, Jehová",
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016846",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/46-gracias-jehova/",
+              "placement": "opening",
+              "audioUrl": "https://cfp2.jw-cdn.org/a/0bbe95/1/o/sjjm_S_046.mp3",
+              "videoUrl": "https://cfp2.jw-cdn.org/a/3b02ef7/1/o/sjjm_S_046_r360P.mp4"
+            },
+            {
+              "position": "Conclusión",
+              "number": 139,
+              "title": "¿Te ves en el nuevo mundo?",
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016939",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/139-te-ves-nuevo-mundo/",
+              "placement": "closing",
+              "audioUrl": "https://cfp2.jw-cdn.org/a/496383/3/o/sjjm_S_139.mp3",
+              "videoUrl": "https://cfp2.jw-cdn.org/a/1d982c/5/o/sjjm_S_139_r360P.mp4"
+            }
+          ]
         }
       },
       "publication": {
@@ -21,7 +624,7 @@
         },
         "at": {
           "status": "published",
-          "url": "https://www.jw.org/es/biblioteca/revistas/atalaya-estudio-octubre-2026/",
+          "url": "https://wol.jw.org/es/wol/d/r4/lp-s/2026601",
           "verifiedOn": "2026-11-27",
           "kind": "regular"
         }

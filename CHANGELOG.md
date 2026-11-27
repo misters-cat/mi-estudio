@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.5.0 — 27-11-2026 · Primera reunión de diciembre preparada
+
+- La Atalaya del 7 al 13 de diciembre de 2026: 16 comentarios principales que abarcan 19 párrafos, cuatro textos LEA, tres ilustraciones, tres preguntas de repaso y orientación al conductor.
+- Cotejo del RTF aportado con la publicación oficial; enlaces de imágenes y dos canciones obtenidos del catálogo oficial.
+- Estado editorial finalizado para la preparación de esta reunión, con referencias literales privadas postergadas por decisión del usuario. No se modifica el diseño ni la semana piloto.
+
 ## 0.4.14 — 27-11-2026 · Texto original de las referencias
 
 - Consultar referencias prioriza el texto literal privado, no la síntesis. Cuando no está disponible indica que falta incorporarlo.
