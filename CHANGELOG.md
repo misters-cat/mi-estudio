@@ -1,5 +1,13 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.5 — 27-11-2026 · Multimedia en el orden de la reunión
+
+- Canciones plegables al inicio, en Nuestra vida cristiana y al cierre según el programa oficial.
+- Acceso a las páginas oficiales de audio y video de las cinco canciones de la semana piloto.
+- Mini reproductor nativo para archivos de audio o video seleccionados por el usuario, sin subir archivos ni reproducir automáticamente.
+- Soporte para videos de reunión vinculados a la sección o asignación correspondiente; sin inventar videos para la semana piloto.
+- Se mantienen notas, controles, colores y plegado. No se distribuyen archivos multimedia oficiales desde GitHub.
+
 ## 0.4.4 — 27-11-2026 · Contraste entre preguntas
 
 - Encabezados alternados en azul y lila suaves, bordes visibles y mayor separación entre preguntas y asignaciones.

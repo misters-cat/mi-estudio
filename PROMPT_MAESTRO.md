@@ -325,3 +325,8 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 - Mostrar pregunta y datos de asignación antes de la respuesta personal; distinguir preguntas oficiales de preguntas de reflexión creadas para las perlas.
 - Incluir enlaces oficiales verificables para canciones, textos bíblicos, publicaciones, lecciones y cada imagen en el elemento correspondiente. Los enlaces a imágenes sustituyen la incrustación en el sitio público; no republicar material protegido. No inventar URLs ni referencias.
 - Mantener separado el comentario personal de la fuente; el botón Copiar solo copia el comentario. Registrar las mejoras en CHANGELOG.md y en el historial de la aplicación.
+
+
+## Anexo multimedia (v0.4.5)
+- Cotejar las canciones y los videos con el programa oficial; colocarlos en su posición real. Usar songs[].placement (opening, section:ID, closing) y songs[].mediaPage (página oficial de audio/video). Para videos, usar media en la sección o asignación correspondiente con title y url oficiales; también admite meeting.media con placement. Nunca inventar recursos ni confundir ilustraciones con videos. Si la reunión no asigna videos, no añadirlos.
+- No republicar ni incrustar archivos remotos de jw.org; enlazar al reproductor oficial y permitir reproducción local de archivos elegidos por el usuario. No subir ni almacenar esos archivos. Conservar el resto de la preparación y su historial.

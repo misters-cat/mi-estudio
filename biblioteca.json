@@ -658,7 +658,7 @@
             }
           ],
           "subtitle": "Efesios 5:17 · Educar y proteger la conciencia",
-          "revision": 3,
+          "revision": 4,
           "overview": "Efesios 5:17 · Educar y proteger la conciencia para comprender la voluntad de Jehová.",
           "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/2026642",
           "songs": [
@@ -666,13 +666,17 @@
               "position": "Inicio",
               "number": 36,
               "title": "Cuidemos nuestro corazón",
-              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016836"
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016836",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/36-cuidemos-nuestro-corazon/?media=sjjm",
+              "placement": "opening"
             },
             {
               "position": "Conclusión",
               "number": 159,
               "title": "Demos gloria a Jehová",
-              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102022959"
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102022959",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/159-Demos-gloria-a-Jehov%C3%A1/?media=sjjm",
+              "placement": "closing"
             }
           ],
           "readings": [
@@ -1132,7 +1136,7 @@
             }
           ],
           "subtitle": "Ezequiel 11 y 12",
-          "revision": 3,
+          "revision": 4,
           "overview": "Ezequiel 11 y 12 · Introducción 1 min; Tesoros 10 + 10 + 4 min; Maestros 3 + 4 + 5 min; Vida cristiana 15 min; Estudio bíblico 30 min; conclusión 3 min.",
           "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/202027001",
           "songs": [
@@ -1140,19 +1144,25 @@
               "position": "Inicio",
               "number": 83,
               "title": "De casa en casa",
-              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016883"
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016883",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/83-de-casa-en-casa/?media=sjjc",
+              "placement": "opening"
             },
             {
               "position": "Vida cristiana",
               "number": 2,
               "title": "Tu nombre es Jehová",
-              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016802"
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102016802",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/2-tu-nombre-es-jehova/",
+              "placement": "section:life"
             },
             {
               "position": "Conclusión",
               "number": 164,
               "title": "Confiar en ti",
-              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102022964"
+              "url": "https://wol.jw.org/es/wol/d/r4/lp-s/1102022964",
+              "mediaPage": "https://www.jw.org/es/biblioteca/m%C3%BAsica-canciones/cantemos-con-gozo/164-confiar-en-ti/?media=sjjm",
+              "placement": "closing"
             }
           ],
           "readings": [
