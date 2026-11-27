@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.11 — 27-11-2026 · Miniaturas y visor personal de imágenes
+
+- Miniaturas en las referencias de cada asignación, con ampliación en un diálogo de la propia aplicación y cierre sin abandonar el estudio.
+- Visualización personal activable una vez por dispositivo; las imágenes se solicitan a la fuente oficial, sin copias en GitHub ni caché propia de la app.
+- Seis recursos visuales verificados en la semana piloto, incluida la tabla bíblica de Ezequiel.
+- Conserva las proporciones, el modo oscuro, las referencias, los comentarios y el reproductor de audio/video. Alternativa a la fuente oficial si falla la carga.
+
 ## 0.4.10 — 27-11-2026 · Reproducción directa y recarga de versión
 
 - Audio y video usan elementos multimedia nativos con la URL oficial, sin fetch ni conversión a Blob para recursos remotos.

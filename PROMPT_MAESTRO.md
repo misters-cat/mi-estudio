@@ -340,3 +340,7 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 ## Anexo v0.4.8: control editorial
 - Por cada semana verificar la publicación oficial en JW/WOL y registrar publication.vmc/at con status, url, verifiedOn, kind (regular/special). Mantener los registros de publicaciones ya verificadas cuando se amplíe la biblioteca.
 - Solo establecer status ready cuando todo el estudio correspondiente esté completo y revisado conforme al Prompt Maestro. Mantener pilot si faltan elementos, pending si no se ha preparado. El avance personal del usuario es independiente. Actualizar fecha y registro de versiones en cada entrega.
+
+
+## Anexo v0.4.11 · imágenes
+- Verificar cada ilustración en la publicación oficial, mediante su enlace directo de imagen WOL. Incluirla en resources con kind image y label descriptivo en la pregunta o asignación correspondiente. Para diagramas y tablas visuales, proceder igual. No inventar URLs. Se mostrarán miniaturas y un visor de consulta personal, sin alojar copias de las imágenes en el repositorio. La visualización se activa en cada dispositivo; si la fuente no permite la carga, conservar enlace oficial. Esta indicación sustituye la restricción previa de mostrar solamente enlaces en la vista personal.

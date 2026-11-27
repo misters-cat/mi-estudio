@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.10
+# Mi Estudio v0.4.11
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -29,3 +29,5 @@ Calendario en Biblioteca: cada semana conserva publication.vmc y publication.at 
 Los MP3 oficiales se reproducen con audio.src directo, sin fetch ni Blob previo. No se guardan en el repositorio. El video conserva su método de carga anterior. La reproducción depende de la disponibilidad del servidor oficial y del navegador; en caso de error, usar los accesos oficiales. No confundir mostrar el reproductor con confirmar reproducción efectiva.
 
 Desde v0.4.10 ambos formatos oficiales usan la reproducción nativa directa. El método previo de fetch para video queda reemplazado. Se muestra el código de error de HTMLMediaElement y se mantiene la alternativa oficial o local. Actualizar usa appv y refresh en la URL para reducir caché antigua. No se modifica la biblioteca.
+
+Visor de imágenes: resources con kind image y URL directa oficial WOL verificada. Activar una vez para consulta personal en el dispositivo (Biblioteca o tarjeta de imagen). Las miniaturas se cargan desde su fuente; el diálogo se cierra sin navegación. No se almacenan archivos de imágenes en GitHub ni se interceptan en la caché de la app. En caso de bloqueo se mantiene el enlace oficial. No presentar esta función como permiso de redistribución.

@@ -1052,6 +1052,11 @@
                       "label": "Imagen oficial · Ezequiel",
                       "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/gwt/2026/25",
                       "kind": "image"
+                    },
+                    {
+                      "label": "Tabla de los libros de la Biblia",
+                      "url": "https://wol.jw.org/es/wol/mp/r4/lp-s/gwt/2026/27",
+                      "kind": "image"
                     }
                   ]
                 },
@@ -1196,7 +1201,7 @@
             }
           ],
           "subtitle": "Ezequiel 11 y 12",
-          "revision": 5,
+          "revision": 6,
           "overview": "Ezequiel 11 y 12 · Introducción 1 min; Tesoros 10 + 10 + 4 min; Maestros 3 + 4 + 5 min; Vida cristiana 15 min; Estudio bíblico 30 min; conclusión 3 min.",
           "officialUrl": "https://wol.jw.org/es/wol/d/r4/lp-s/202027001",
           "songs": [
