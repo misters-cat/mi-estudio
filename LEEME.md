@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.8
+# Mi Estudio v0.4.9
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -25,3 +25,5 @@ Actualización multimedia: audioUrl y videoUrl permiten cargar MP3/MP4 desde enl
 Actualización de la aplicación: botón ↻ en la cabecera o Biblioteca > Actualizar aplicación. Consulta version.json directamente en red, solicita actualización del service worker y recarga. No modifica la clave de datos personales. Mantener APP_VERSION, version.json, caché del service worker, etiqueta del pie de página e historial sincronizados en todas las publicaciones futuras. No cambiar el formato ni borrar datos locales. Las ediciones no guardadas impiden la recarga.
 
 Calendario en Biblioteca: cada semana conserva publication.vmc y publication.at con status published, url oficial, verifiedOn y kind regular/special. No confundir publicación oficial con estudio preparado. ready exige contenido completo y revisado; pilot se muestra En revisión. No convertir progreso local en estado editorial. El calendario usa los estados de la biblioteca y enlaces de fuentes oficiales. APP_UPDATED y version.json.date se actualizan al publicar. No mostrar cantidades de reuniones incorporadas.
+
+Los MP3 oficiales se reproducen con audio.src directo, sin fetch ni Blob previo. No se guardan en el repositorio. El video conserva su método de carga anterior. La reproducción depende de la disponibilidad del servidor oficial y del navegador; en caso de error, usar los accesos oficiales. No confundir mostrar el reproductor con confirmar reproducción efectiva.

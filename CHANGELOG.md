@@ -1,5 +1,12 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.9 — 27-11-2026 · Corrección de reproducción MP3
+
+- Los audios MP3 se cargan mediante el reproductor nativo HTML5, sin descarga previa mediante fetch ni conversión a Blob.
+- Se conserva el reproductor de video existente; el audio muestra estados reales de carga y error, y admite reintentos.
+- Al cerrar o cambiar la vista se detiene la reproducción y se libera la fuente multimedia.
+- Sin cambios en contenidos, calendario, controles ni datos personales.
+
 ## 0.4.8 — 27-11-2026 · Calendario de publicaciones y preparación IA
 
 - Fecha de última actualización en lugar de contadores de reuniones incorporadas.
