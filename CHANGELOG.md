@@ -1,5 +1,11 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.3 — 27-11-2026 · Restauración del botón de copiado
+
+- Se revierte únicamente el cambio de ubicación del botón Copiar de v0.4.2.
+- El botón vuelve a aparecer debajo del comentario, dentro del contenido desplegable, junto a Editar.
+- Se mantienen las canciones, referencias, imágenes enlazadas, progreso y plegado de v0.4.1.
+
 ## 0.4.2 — 27-11-2026 · Copiado individual siempre visible
 
 - Botón Copiar comentario junto a Marcar preparado en cada pregunta o asignación, incluso con la respuesta plegada.

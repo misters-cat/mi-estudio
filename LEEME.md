@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.2
+# Mi Estudio v0.4.3
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -14,4 +14,4 @@ La semana piloto tiene preguntas cotejadas con los RTF, enlaces oficiales y come
 
 Formato: pregunta, asignación o contexto, texto bíblico y referencias mediante resources, seguidos de la preparación personal. Campos songs y readings. No almacenar ni incrustar ilustraciones o música; enlazar a fuentes oficiales. Los recursos externos requieren Internet.
 
-Cada tarjeta incluye Copiar comentario junto al control de preparación, fuera del cuerpo plegable. Al editar, copia el texto actual del editor; no modifica ni guarda el comentario por sí solo.
+El botón Copiar conserva su ubicación original debajo del comentario, junto a Editar.
