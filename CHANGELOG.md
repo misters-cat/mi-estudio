@@ -1,5 +1,13 @@
 # Historial de versiones — Mi Estudio
 
+## 0.4.8 — 27-11-2026 · Calendario de publicaciones y preparación IA
+
+- Fecha de última actualización en lugar de contadores de reuniones incorporadas.
+- Calendario por mes con estados independientes para publicación oficial de Vida y Ministerio y La Atalaya, y preparación con IA.
+- Fuentes oficiales verificadas para las semanas del 7 de diciembre de 2026 al 2 de mayo de 2027, incluyendo el programa especial de Conmemoración.
+- Semanas piloto en revisión y estudios finalizados únicamente cuando el contenido tiene estado ready; el progreso personal no cambia ese estado.
+- Enlaces a publicaciones oficiales, acceso a cada reunión y filtro de semanas pendientes o finalizadas.
+
 ## 0.4.7 — 27-11-2026 · Botón de actualización de la app
 
 - Botón de actualización en la barra superior y en Biblioteca, con consulta de la versión publicada en version.json.

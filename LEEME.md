@@ -1,4 +1,4 @@
-# Mi Estudio v0.4.7
+# Mi Estudio v0.4.8
 
 Aplicación personal independiente, inspirada en la organización semanal de WOL. No es material oficial.
 
@@ -23,3 +23,5 @@ Multimedia: songs[].placement admite opening, section:ID o closing; songs[].medi
 Actualización multimedia: audioUrl y videoUrl permiten cargar MP3/MP4 desde enlaces públicos oficiales verificados mediante una solicitud del usuario y reproducirlos localmente con URL temporal. No se alojan archivos ni se usa proxy; si CORS/red impide la carga, se ofrece JW.ORG o archivo local. La sección Tesoros conserva su orden oficial y todos sus IDs.
 
 Actualización de la aplicación: botón ↻ en la cabecera o Biblioteca > Actualizar aplicación. Consulta version.json directamente en red, solicita actualización del service worker y recarga. No modifica la clave de datos personales. Mantener APP_VERSION, version.json, caché del service worker, etiqueta del pie de página e historial sincronizados en todas las publicaciones futuras. No cambiar el formato ni borrar datos locales. Las ediciones no guardadas impiden la recarga.
+
+Calendario en Biblioteca: cada semana conserva publication.vmc y publication.at con status published, url oficial, verifiedOn y kind regular/special. No confundir publicación oficial con estudio preparado. ready exige contenido completo y revisado; pilot se muestra En revisión. No convertir progreso local en estado editorial. El calendario usa los estados de la biblioteca y enlaces de fuentes oficiales. APP_UPDATED y version.json.date se actualizan al publicar. No mostrar cantidades de reuniones incorporadas.

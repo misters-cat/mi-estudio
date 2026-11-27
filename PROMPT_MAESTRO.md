@@ -335,3 +335,8 @@ El resultado debe ser una guía de preparación completa, confiable y agradable 
 ## Anexo v0.4.6
 - Respetar el orden de Tesoros: discurso y meditación, perla oficial, todas las perlas adicionales agrupadas en orden bíblico, lectura al final. No cambiar IDs al reordenar.
 - Los campos audioUrl/videoUrl solo se completan con enlaces públicos oficiales MP3/MP4 verificados en las opciones de descarga. La app carga el archivo temporalmente a petición del usuario para uso personal, sin redistribuirlo, almacenarlo en servidores ni eludir restricciones. Mantener enlace a la fuente y alternativa local. Este anexo reemplaza la indicación anterior de limitar la reproducción interna a selección manual.
+
+
+## Anexo v0.4.8: control editorial
+- Por cada semana verificar la publicación oficial en JW/WOL y registrar publication.vmc/at con status, url, verifiedOn, kind (regular/special). Mantener los registros de publicaciones ya verificadas cuando se amplíe la biblioteca.
+- Solo establecer status ready cuando todo el estudio correspondiente esté completo y revisado conforme al Prompt Maestro. Mantener pilot si faltan elementos, pending si no se ha preparado. El avance personal del usuario es independiente. Actualizar fecha y registro de versiones en cada entrega.
